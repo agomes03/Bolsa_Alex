@@ -8,36 +8,36 @@
 "Coca-Cola Europacific Partners",
 "Mercado Continuo"
 ],
-"FCC.MC": [
-"Fomento de Construcciones y Contratas",
+"CIE.MC": [
+"CIE Automotive",
 "Mercado Continuo"
 ],
 "VID.MC": [
 "Vidrala",
 "Mercado Continuo"
 ],
-"CIE.MC": [
-"CIE Automotive",
-"Mercado Continuo"
-],
 "CIRSA.MC": [
 "Cirsa Enterprises",
-"Mercado Continuo"
-],
-"EBRO.MC": [
-"Ebro Foods",
-"Mercado Continuo"
-],
-"DIA.MC": [
-"Distribuidora Internacional de Alimentación",
 "Mercado Continuo"
 ],
 "ENO.MC": [
 "Elecnor",
 "Mercado Continuo"
 ],
+"DIA.MC": [
+"Distribuidora Internacional de Alimentación",
+"Mercado Continuo"
+],
+"EBRO.MC": [
+"Ebro Foods",
+"Mercado Continuo"
+],
 "MEL.MC": [
 "Meliá Hotels International",
+"Mercado Continuo"
+],
+"TRE.MC": [
+"Técnicas Reunidas",
 "Mercado Continuo"
 ],
 "VIS.MC": [
@@ -48,20 +48,16 @@
 "Cementos Molins",
 "Mercado Continuo"
 ],
+"ALM.MC": [
+"Almirall",
+"Mercado Continuo"
+],
 "APAM.MC": [
 "Aperam",
 "Mercado Continuo"
 ],
 "CAF.MC": [
 "Construcciones y Auxiliar de Ferrocarriles",
-"Mercado Continuo"
-],
-"TRE.MC": [
-"Técnicas Reunidas",
-"Mercado Continuo"
-],
-"ALM.MC": [
-"Almirall",
 "Mercado Continuo"
 ],
 "HOME.MC": [
@@ -72,12 +68,12 @@
 "DIGI Spain Telecom",
 "Mercado Continuo"
 ],
-"MVC.MC": [
-"Metrovacesa",
-"Mercado Continuo"
-],
 "GEST.MC": [
 "Gestamp Automoción",
+"Mercado Continuo"
+],
+"MVC.MC": [
+"Metrovacesa",
 "Mercado Continuo"
 ],
 "IMC.MC": [
@@ -88,32 +84,32 @@
 "Prosegur Compañía de Seguridad",
 "Mercado Continuo"
 ],
-"ART.MC": [
-"Arteche Lantegi Elkartea",
+"GRE.MC": [
+"Grenergy Renovables",
 "Mercado Continuo"
 ],
-"RLIA.MC": [
-"Realia Business",
+"ART.MC": [
+"Arteche Lantegi Elkartea",
 "Mercado Continuo"
 ],
 "FAE.MC": [
 "Faes Farma",
 "Mercado Continuo"
 ],
+"RLIA.MC": [
+"Realia Business",
+"Mercado Continuo"
+],
 "HBX.MC": [
 "HBX Group International",
 "Mercado Continuo"
 ],
-"GRE.MC": [
-"Grenergy Renovables",
+"LDA.MC": [
+"Línea Directa Aseguradora, S.A., Compañía de Seguros y Reaseguros",
 "Mercado Continuo"
 ],
 "A3M.MC": [
 "Atresmedia Corporación de Medios de Comunicación",
-"Mercado Continuo"
-],
-"LDA.MC": [
-"Línea Directa Aseguradora, S.A., Compañía de Seguros y Reaseguros",
 "Mercado Continuo"
 ],
 "MFEA.MC": [
@@ -136,12 +132,12 @@
 "Clínica Baviera",
 "Mercado Continuo"
 ],
-"COXG.MC": [
-"Cox Infrastructure",
-"Mercado Continuo"
-],
 "R4.MC": [
 "Renta 4 Banco",
+"Mercado Continuo"
+],
+"COXG.MC": [
+"Cox Infrastructure",
 "Mercado Continuo"
 ],
 "TSK.MC": [
@@ -152,52 +148,48 @@
 "ENCE Energía y Celulosa",
 "Mercado Continuo"
 ],
-"AMP.MC": [
-"Amper",
-"Mercado Continuo"
-],
-"ADX.MC": [
-"Audax Renovables",
+"GSJ.MC": [
+"Grupo Empresarial San José",
 "Mercado Continuo"
 ],
 "OHLA.MC": [
 "Obrascón Huarte Lain",
 "Mercado Continuo"
 ],
-"GSJ.MC": [
-"Grupo Empresarial San José",
+"ADX.MC": [
+"Audax Renovables",
 "Mercado Continuo"
 ],
-"EDR.MC": [
-"eDreams ODIGEO",
+"AMP.MC": [
+"Amper",
 "Mercado Continuo"
 ],
 "MCM.MC": [
 "Miquel y Costas & Miquel",
 "Mercado Continuo"
 ],
-"EBROM.MC": [
-"EBRO EV Motors",
-"Mercado Continuo"
-],
 "NXT.MC": [
 "Nueva Expresión Textil",
+"Mercado Continuo"
+],
+"EBROM.MC": [
+"EBRO EV Motors",
 "Mercado Continuo"
 ],
 "ALC.MC": [
 "Altia Consultores",
 "Mercado Continuo"
 ],
-"DOM.MC": [
-"Global Dominion Access",
+"EDR.MC": [
+"eDreams ODIGEO",
 "Mercado Continuo"
 ],
 "EAT.MC": [
 "AmRest",
 "Mercado Continuo"
 ],
-"TUB.MC": [
-"Tubacex",
+"DOM.MC": [
+"Global Dominion Access",
 "Mercado Continuo"
 ],
 "CLR.MC": [
@@ -212,40 +204,36 @@
 "Alantra Partners",
 "Mercado Continuo"
 ],
-"TLGO.MC": [
-"Talgo",
+"TUB.MC": [
+"Tubacex",
 "Mercado Continuo"
 ],
 "ISUR.MC": [
 "Inmobiliaria del Sur",
 "Mercado Continuo"
 ],
+"TLGO.MC": [
+"Talgo",
+"Mercado Continuo"
+],
 "PRS.MC": [
 "Promotora de Informaciones",
-"Mercado Continuo"
-],
-"AZK.MC": [
-"Azkoyen",
-"Mercado Continuo"
-],
-"NAT.MC": [
-"Natac Natural Ingredients",
 "Mercado Continuo"
 ],
 "IZER.MC": [
 "izertis",
 "Mercado Continuo"
 ],
-"SEC.MC": [
-"Secuoya, Grupo de Comunicación",
+"AZK.MC": [
+"Azkoyen",
 "Mercado Continuo"
 ],
 "INDXA.MC": [
 "Indexa Capital",
 "Mercado Continuo"
 ],
-"BKY.MC": [
-"Berkeley Energia",
+"NAT.MC": [
+"Natac Natural Ingredients",
 "Mercado Continuo"
 ],
 "RJF.MC": [
@@ -256,16 +244,16 @@
 "Prim",
 "Mercado Continuo"
 ],
-"SOL.MC": [
-"Soltec Power",
-"Mercado Continuo"
-],
 "ORY.MC": [
 "Oryzon Genomics",
 "Mercado Continuo"
 ],
-"CEV.MC": [
-"Compañía Española de Viviendas en Alquiler",
+"BKY.MC": [
+"Berkeley Energia",
+"Mercado Continuo"
+],
+"SOL.MC": [
+"Soltec Power",
 "Mercado Continuo"
 ],
 "ENER.MC": [
@@ -280,20 +268,16 @@
 "Atrys Health",
 "Mercado Continuo"
 ],
-"SQRL.MC": [
-"Squirrel Media",
-"Mercado Continuo"
-],
 "ATSI.MC": [
 "Aplicaciones y Tratamiento de Sistemas",
 "Mercado Continuo"
 ],
-"BYTE.MC": [
-"ByteTravel",
+"SQRL.MC": [
+"Squirrel Media",
 "Mercado Continuo"
 ],
-"OLE.MC": [
-"Deoleo",
+"BYTE.MC": [
+"ByteTravel",
 "Mercado Continuo"
 ],
 "GAM.MC": [
@@ -308,20 +292,20 @@
 "Nicolás Correa",
 "Mercado Continuo"
 ],
-"AI.MC": [
-"Airtificial Intelligence Structures",
-"Mercado Continuo"
-],
-"GGR.MC": [
-"Greening Group Global",
-"Mercado Continuo"
-],
 "MDF.MC": [
 "Duro Felguera",
 "Mercado Continuo"
 ],
 "VOC.MC": [
 "Vocento",
+"Mercado Continuo"
+],
+"AI.MC": [
+"Airtificial Intelligence Structures",
+"Mercado Continuo"
+],
+"GGR.MC": [
+"Greening Group Global",
 "Mercado Continuo"
 ],
 "VYT.MC": [
@@ -332,16 +316,12 @@
 "Axon Partners",
 "Mercado Continuo"
 ],
-"AMEN.MC": [
-"Aeternal Mentis",
+"SNG.MC": [
+"Singular People",
 "Mercado Continuo"
 ],
 "ALQ.MC": [
 "Alquiber Quality",
-"Mercado Continuo"
-],
-"SNG.MC": [
-"Singular People",
 "Mercado Continuo"
 ],
 "MTB.MC": [
@@ -360,68 +340,80 @@
 "Lingotes Especiales",
 "Mercado Continuo"
 ],
-"GRI.MC": [
-"Griñó Ecologic",
-"Mercado Continuo"
-],
 "SCO.MC": [
 "Seresco",
 "Mercado Continuo"
 ],
-"MAKS.MC": [
-"Making Science",
+"GRI.MC": [
+"Griñó Ecologic",
 "Mercado Continuo"
 ],
 "FACE.MC": [
 "Facephi Biometria",
 "Mercado Continuo"
 ],
-"PAR.MC": [
-"Parlem Telecom Companyia de Telecomunicacions",
+"EZE.MC": [
+"Grupo Ezentis",
 "Mercado Continuo"
 ],
 "480S.MC": [
 "Soluciones Cuatroochenta",
 "Mercado Continuo"
 ],
-"EZE.MC": [
-"Grupo Ezentis",
+"MAKS.MC": [
+"Making Science",
 "Mercado Continuo"
 ],
 "LAB.MC": [
 "Labiana Health",
 "Mercado Continuo"
 ],
+"PAR.MC": [
+"Parlem Telecom Companyia de Telecomunicacions",
+"Mercado Continuo"
+],
 "RIO.MC": [
 "Bodegas Riojanas",
-"Mercado Continuo"
-],
-"NBI.MC": [
-"NBI Bearings Europe",
-"Mercado Continuo"
-],
-"END.MC": [
-"Endurance Motive",
-"Mercado Continuo"
-],
-"LLYC.MC": [
-"Llorente & Cuenca",
 "Mercado Continuo"
 ],
 "DESA.MC": [
 "Desarrollos Especiales de Sistemas de Anclaje",
 "Mercado Continuo"
 ],
+"NBI.MC": [
+"NBI Bearings Europe",
+"Mercado Continuo"
+],
+"LLYC.MC": [
+"Llorente & Cuenca",
+"Mercado Continuo"
+],
+"END.MC": [
+"Endurance Motive",
+"Mercado Continuo"
+],
 "GIGA.MC": [
 "Gigas Hosting",
+"Mercado Continuo"
+],
+"OPTS.MC": [
+"Optare Solutions",
+"Mercado Continuo"
+],
+"ETC.MC": [
+"Energy Solar Tech",
+"Mercado Continuo"
+],
+"HLZ.MC": [
+"Holaluz-Clidom",
 "Mercado Continuo"
 ],
 "REN.MC": [
 "Renta Corporación Real Estate",
 "Mercado Continuo"
 ],
-"HLZ.MC": [
-"Holaluz-Clidom",
+"RDG.MC": [
+"Redegal",
 "Mercado Continuo"
 ],
 "COM.MC": [
@@ -432,28 +424,32 @@
 "Iflex Flexible Packaging",
 "Mercado Continuo"
 ],
-"BST.MC": [
-"Biotechnology Assets",
-"Mercado Continuo"
-],
-"NZI.MC": [
-"NZI Technical Protection",
+"DOMO.MC": [
+"Domo Activos",
 "Mercado Continuo"
 ],
 "TRTK.MC": [
 "Tree Technology",
 "Mercado Continuo"
 ],
+"NZI.MC": [
+"NZI Technical Protection",
+"Mercado Continuo"
+],
+"BST.MC": [
+"Biotechnology Assets",
+"Mercado Continuo"
+],
 "LLN.MC": [
 "LleidaNetworks Serveis Telemàtics",
 "Mercado Continuo"
 ],
-"ETC.MC": [
-"Energy Solar Tech",
-"Mercado Continuo"
-],
 "NYE.MC": [
 "Nyesa Valores Corporación",
+"Mercado Continuo"
+],
+"KOM.MC": [
+"Plásticos Compuestos",
 "Mercado Continuo"
 ],
 "SAI.MC": [
@@ -474,12 +470,12 @@
 ]
 },
 "España (BME Growth y SOCIMIs pequeñas)": {
-"YATO.MC": [
-"Atom Hoteles SOCIMI",
+"YCPS.MC": [
+"Castellana Properties Socimi",
 "BME Growth"
 ],
-"YTST.MC": [
-"Testa Residencial SOCIMI",
+"YATO.MC": [
+"Atom Hoteles SOCIMI",
 "BME Growth"
 ],
 "YVIT.MC": [
@@ -490,20 +486,20 @@
 "All Iron Re I Socimi",
 "BME Growth"
 ],
-"YDOA.MC": [
-"Inversiones Doalca SOCIMI",
-"BME Growth"
-],
-"YLFG.MC": [
-"Lafinca Global Assets SOCIMI",
+"YORE.MC": [
+"Olimpo Real Estate SOCIMI",
 "BME Growth"
 ],
 "YGOP.MC": [
 "Gop Properties Socimi",
 "BME Growth"
 ],
-"YIBI.MC": [
-"Ibi Lion Socimi",
+"YADR.MC": [
+"Adriano Care SOCIMI",
+"BME Growth"
+],
+"YHSP.MC": [
+"Hispanotels Inversiones Socimi",
 "BME Growth"
 ],
 "YADV.MC": [
@@ -522,12 +518,24 @@
 "Milepro Logística Última Milla Socimi",
 "BME Growth"
 ],
+"YQUO.MC": [
+"Quonia Socimi",
+"BME Growth"
+],
 "YHCR.MC": [
 "Home Capital Rentals Socimi S.A. Fund",
 "BME Growth"
 ],
 "YMIB.MC": [
 "Mistral Iberia Real Estate SOCIMI",
+"BME Growth"
+],
+"YNPC.MC": [
+"Nextpoint Capital Socimi, S.A., Acciones Fund",
+"BME Growth"
+],
+"YGO2.MC": [
+"Greenoak Spain Holdings Socimi II",
 "BME Growth"
 ]
 },
@@ -548,14 +556,6 @@
 "Banco Bradesco",
 "Latibex"
 ],
-"XAXIA.MC": [
-"AXIA Energia",
-"Latibex"
-],
-"XGGB.MC": [
-"Gerdau",
-"Latibex"
-],
 "XCMIG.MC": [
 "Companhia Energética de Minas Gerais - CEMIG",
 "Latibex"
@@ -564,8 +564,8 @@
 "Banco BBVA Argentina",
 "Latibex"
 ],
-"XUSI.MC": [
-"Usinas Siderúrgicas de Minas Gerais",
+"XBRPP.MC": [
+"Bradespar",
 "Latibex"
 ],
 "XUSIO.MC": [
@@ -574,6 +574,10 @@
 ],
 "XBRPO.MC": [
 "Bradespar",
+"Latibex"
+],
+"XUSI.MC": [
+"Usinas Siderúrgicas de Minas Gerais",
 "Latibex"
 ],
 "XVOLB.MC": [
@@ -2077,7 +2081,7 @@
 "EEUU (otras grandes)"
 ],
 "ANT": [
-"Anthropic, PBC Class A Common Stock",
+"Anthropic, PBC",
 "EEUU (otras grandes)"
 ],
 "SKHY": [
@@ -2088,12 +2092,12 @@
 "ASML",
 "EEUU (otras grandes)"
 ],
-"ARM": [
-"Arm",
-"EEUU (otras grandes)"
-],
 "SHOP": [
 "Shopify",
+"EEUU (otras grandes)"
+],
+"ARM": [
+"Arm",
 "EEUU (otras grandes)"
 ],
 "SNY": [
@@ -2108,24 +2112,28 @@
 "MercadoLibre",
 "EEUU (otras grandes)"
 ],
-"NTES": [
-"NetEase",
-"EEUU (otras grandes)"
-],
 "ARGX": [
 "argenx",
+"EEUU (otras grandes)"
+],
+"NTES": [
+"NetEase",
 "EEUU (otras grandes)"
 ],
 "CCEP": [
 "Coca-Cola Europacific Partners",
 "EEUU (otras grandes)"
 ],
-"TRI": [
-"Thomson Reuters",
-"EEUU (otras grandes)"
-],
 "ONC": [
 "BeOne Medicines",
+"EEUU (otras grandes)"
+],
+"ZS": [
+"Zscaler",
+"EEUU (otras grandes)"
+],
+"TRI": [
+"Thomson Reuters",
 "EEUU (otras grandes)"
 ],
 "NTRA": [
@@ -2136,52 +2144,48 @@
 "Ferrovial",
 "EEUU (otras grandes)"
 ],
-"ZS": [
-"Zscaler",
-"EEUU (otras grandes)"
-],
 "RVMD": [
 "Revolution Medicines",
-"EEUU (otras grandes)"
-],
-"INSM": [
-"Insmed",
-"EEUU (otras grandes)"
-],
-"JD": [
-"JD.com",
-"EEUU (otras grandes)"
-],
-"TEAM": [
-"Atlassian",
-"EEUU (otras grandes)"
-],
-"MDLN": [
-"Medline",
-"EEUU (otras grandes)"
-],
-"ALAB": [
-"Astera Labs",
-"EEUU (otras grandes)"
-],
-"GMAB": [
-"Genmab",
-"EEUU (otras grandes)"
-],
-"MSTR": [
-"Strategy",
 "EEUU (otras grandes)"
 ],
 "RKLB": [
 "Rocket Lab",
 "EEUU (otras grandes)"
 ],
-"ERIC": [
-"Telefonaktiebolaget LM Ericsson",
+"INSM": [
+"Insmed",
+"EEUU (otras grandes)"
+],
+"ALAB": [
+"Astera Labs",
+"EEUU (otras grandes)"
+],
+"MDLN": [
+"Medline",
+"EEUU (otras grandes)"
+],
+"GMAB": [
+"Genmab",
 "EEUU (otras grandes)"
 ],
 "ESLT": [
 "Elbit Systems",
+"EEUU (otras grandes)"
+],
+"TEAM": [
+"Atlassian",
+"EEUU (otras grandes)"
+],
+"ROIV": [
+"Roivant Sciences",
+"EEUU (otras grandes)"
+],
+"JD": [
+"JD.com",
+"EEUU (otras grandes)"
+],
+"ERIC": [
+"Telefonaktiebolaget LM Ericsson",
 "EEUU (otras grandes)"
 ],
 "RPRX": [
@@ -2192,16 +2196,12 @@
 "Vodafone Group Public",
 "EEUU (otras grandes)"
 ],
-"ROIV": [
-"Roivant Sciences",
+"NBIS": [
+"Nebius",
 "EEUU (otras grandes)"
 ],
 "RYAAY": [
 "Ryanair",
-"EEUU (otras grandes)"
-],
-"BSP": [
-"Bending Spoons",
 "EEUU (otras grandes)"
 ],
 "FWONK": [
@@ -2212,60 +2212,56 @@
 "Tradeweb Markets",
 "EEUU (otras grandes)"
 ],
+"MSTR": [
+"Strategy",
+"EEUU (otras grandes)"
+],
+"BSP": [
+"Bending Spoons",
+"EEUU (otras grandes)"
+],
 "FWONA": [
 "Formula One",
-"EEUU (otras grandes)"
-],
-"NBIS": [
-"Nebius",
-"EEUU (otras grandes)"
-],
-"ZM": [
-"Zoom Communications",
-"EEUU (otras grandes)"
-],
-"TCOM": [
-"Trip.com",
-"EEUU (otras grandes)"
-],
-"UTHR": [
-"United Therapeutics",
 "EEUU (otras grandes)"
 ],
 "CRWV": [
 "CoreWeave",
 "EEUU (otras grandes)"
 ],
-"FCNCA": [
-"First Citizens BancShares",
+"ZM": [
+"Zoom Communications",
 "EEUU (otras grandes)"
 ],
 "CBRS": [
 "Cerebras Systems",
 "EEUU (otras grandes)"
 ],
-"ARXS": [
-"Arxis",
+"TCOM": [
+"Trip.com",
 "EEUU (otras grandes)"
 ],
 "BNTX": [
 "BioNTech",
 "EEUU (otras grandes)"
 ],
+"ENTG": [
+"Entegris",
+"EEUU (otras grandes)"
+],
+"UTHR": [
+"United Therapeutics",
+"EEUU (otras grandes)"
+],
+"ARXS": [
+"Arxis",
+"EEUU (otras grandes)"
+],
 "ALNY": [
 "Alnylam Pharmaceuticals",
 "EEUU (otras grandes)"
 ],
-"CRDO": [
-"Credo Technology",
-"EEUU (otras grandes)"
-],
-"LPLA": [
-"LPL Financial",
-"EEUU (otras grandes)"
-],
-"BIDU": [
-"Baidu",
+"FCNCA": [
+"First Citizens BancShares",
 "EEUU (otras grandes)"
 ],
 "RGLD": [
@@ -2280,16 +2276,24 @@
 "GLOBALFOUNDRIES",
 "EEUU (otras grandes)"
 ],
+"WWD": [
+"Woodward",
+"EEUU (otras grandes)"
+],
 "AFRM": [
 "Affirm",
 "EEUU (otras grandes)"
 ],
-"ENTG": [
-"Entegris",
+"BIDU": [
+"Baidu",
 "EEUU (otras grandes)"
 ],
-"WWD": [
-"Woodward",
+"LPLA": [
+"LPL Financial",
+"EEUU (otras grandes)"
+],
+"LSCC": [
+"Lattice Semiconductor",
 "EEUU (otras grandes)"
 ],
 "TSM": [
@@ -2336,16 +2340,16 @@
 "Alibaba",
 "EEUU (otras grandes)"
 ],
-"TD": [
-"Toronto-Dominion Bank",
+"BHP": [
+"BHP",
 "EEUU (otras grandes)"
 ],
 "TTE": [
 "TotalEnergies",
 "EEUU (otras grandes)"
 ],
-"BHP": [
-"BHP",
+"TD": [
+"Toronto-Dominion Bank",
 "EEUU (otras grandes)"
 ],
 "NVO": [
@@ -2356,36 +2360,44 @@
 "Banco Santander",
 "EEUU (otras grandes)"
 ],
-"SONY": [
-"Sony",
-"EEUU (otras grandes)"
-],
 "BUD": [
 "Anheuser-Busch InBev",
 "EEUU (otras grandes)"
 ],
-"HDB": [
-"HDFC Bank",
+"SONY": [
+"Sony",
 "EEUU (otras grandes)"
 ],
 "SMFG": [
 "Sumitomo Mitsui Financial",
 "EEUU (otras grandes)"
 ],
+"HDB": [
+"HDFC Bank",
+"EEUU (otras grandes)"
+],
 "UL": [
 "Unilever",
+"EEUU (otras grandes)"
+],
+"NET": [
+"Cloudflare",
 "EEUU (otras grandes)"
 ],
 "UBS": [
 "UBS",
 "EEUU (otras grandes)"
 ],
-"BBVA": [
-"Banco Bilbao Vizcaya Argentaria",
-"EEUU (otras grandes)"
-],
 "IBN": [
 "ICICI Bank",
+"EEUU (otras grandes)"
+],
+"RIO": [
+"Rio Tinto",
+"EEUU (otras grandes)"
+],
+"SCCO": [
+"Southern Copper",
 "EEUU (otras grandes)"
 ],
 "BTI": [
@@ -2396,12 +2408,8 @@
 "Spotify Technology",
 "EEUU (otras grandes)"
 ],
-"SCCO": [
-"Southern Copper",
-"EEUU (otras grandes)"
-],
-"RIO": [
-"Rio Tinto",
+"BBVA": [
+"Banco Bilbao Vizcaya Argentaria",
 "EEUU (otras grandes)"
 ],
 "MFG": [
@@ -2416,48 +2424,44 @@
 "Bank of Montreal",
 "EEUU (otras grandes)"
 ],
-"PBR": [
-"Petróleo Brasileiro S.A. - Petrobras",
-"EEUU (otras grandes)"
-],
-"NET": [
-"Cloudflare",
-"EEUU (otras grandes)"
-],
 "ENB": [
 "Enbridge",
 "EEUU (otras grandes)"
 ],
-"WFC-PC": [
-"Wells Fargo &",
-"EEUU (otras grandes)"
-],
-"BNS": [
-"Bank of Nova Scotia",
+"PBR": [
+"Petróleo Brasileiro S.A. - Petrobras",
 "EEUU (otras grandes)"
 ],
 "GSK": [
 "GSK",
 "EEUU (otras grandes)"
 ],
-"PBR-A": [
-"Petróleo Brasileiro S.A. - Petrobras",
+"WFC-PC": [
+"Wells Fargo &",
 "EEUU (otras grandes)"
 ],
 "SNOW": [
 "Snowflake",
 "EEUU (otras grandes)"
 ],
+"BNS": [
+"Bank of Nova Scotia",
+"EEUU (otras grandes)"
+],
+"PBR-A": [
+"Petróleo Brasileiro S.A. - Petrobras",
+"EEUU (otras grandes)"
+],
 "CM": [
 "Canadian Imperial Bank of Commerce",
 "EEUU (otras grandes)"
 ],
-"CNQ": [
-"Canadian Natural Resources",
-"EEUU (otras grandes)"
-],
 "BN": [
 "Brookfield",
+"EEUU (otras grandes)"
+],
+"CNQ": [
+"Canadian Natural Resources",
 "EEUU (otras grandes)"
 ],
 "EQNR": [
@@ -2476,10 +2480,6 @@
 "ING Groep",
 "EEUU (otras grandes)"
 ],
-"ITUB": [
-"Itaú Unibanco",
-"EEUU (otras grandes)"
-],
 "NGG": [
 "National Grid",
 "EEUU (otras grandes)"
@@ -2492,96 +2492,100 @@
 "Enterprise Products Partners L.P",
 "EEUU (otras grandes)"
 ],
-"E": [
-"Eni",
-"EEUU (otras grandes)"
-],
-"CNI": [
-"Canadian National Railway",
+"ITUB": [
+"Itaú Unibanco",
 "EEUU (otras grandes)"
 ],
 "SU": [
 "Suncor Energy",
 "EEUU (otras grandes)"
 ],
-"AMX": [
-"América Móvil",
+"CNI": [
+"Canadian National Railway",
 "EEUU (otras grandes)"
 ],
-"TAK": [
-"Takeda Pharmaceutical",
-"EEUU (otras grandes)"
-],
-"RACE": [
-"Ferrari",
-"EEUU (otras grandes)"
-],
-"LYG": [
-"Lloyds Banking",
-"EEUU (otras grandes)"
-],
-"BCS": [
-"Barclays",
-"EEUU (otras grandes)"
-],
-"RELX": [
-"RELX",
-"EEUU (otras grandes)"
-],
-"MFC": [
-"Manulife Financial",
+"E": [
+"Eni",
 "EEUU (otras grandes)"
 ],
 "ASX": [
 "ASE Technology",
 "EEUU (otras grandes)"
 ],
+"TAK": [
+"Takeda Pharmaceutical",
+"EEUU (otras grandes)"
+],
+"AMX": [
+"América Móvil",
+"EEUU (otras grandes)"
+],
+"RELX": [
+"RELX",
+"EEUU (otras grandes)"
+],
+"BCS": [
+"Barclays",
+"EEUU (otras grandes)"
+],
+"RACE": [
+"Ferrari",
+"EEUU (otras grandes)"
+],
 "TRP": [
 "TC Energy",
 "EEUU (otras grandes)"
 ],
-"NU": [
-"Nu",
+"LYG": [
+"Lloyds Banking",
+"EEUU (otras grandes)"
+],
+"MFC": [
+"Manulife Financial",
 "EEUU (otras grandes)"
 ],
 "LNG": [
 "Cheniere Energy",
 "EEUU (otras grandes)"
 ],
-"NWG": [
-"NatWest",
-"EEUU (otras grandes)"
-],
-"DB": [
-"Deutsche Bank",
+"WPM": [
+"Wheaton Precious Metals",
 "EEUU (otras grandes)"
 ],
 "B": [
 "Barrick Mining",
 "EEUU (otras grandes)"
 ],
-"WPM": [
-"Wheaton Precious Metals",
+"DB": [
+"Deutsche Bank",
 "EEUU (otras grandes)"
 ],
-"MPLX": [
-"MPLX LP",
+"NWG": [
+"NatWest",
 "EEUU (otras grandes)"
 ],
 "DEO": [
 "Diageo",
 "EEUU (otras grandes)"
 ],
+"MPLX": [
+"MPLX LP",
+"EEUU (otras grandes)"
+],
+"NU": [
+"Nu",
+"EEUU (otras grandes)"
+],
 "INFY": [
 "Infosys",
 "EEUU (otras grandes)"
 ],
-"FNV": [
-"Franco-Nevada",
-"EEUU (otras grandes)"
-],
 "CVE": [
 "Cenovus Energy",
+"EEUU (otras grandes)"
+],
+"FNV": [
+"Franco-Nevada",
 "EEUU (otras grandes)"
 ],
 "HEI": [
@@ -2592,20 +2596,24 @@
 "Teva Pharmaceutical Industries",
 "EEUU (otras grandes)"
 ],
-"WCN": [
-"Waste Connections",
-"EEUU (otras grandes)"
-],
 "MT": [
 "ArcelorMittal",
 "EEUU (otras grandes)"
 ],
-"ABEV": [
-"Ambev",
+"UI": [
+"Ubiquiti",
+"EEUU (otras grandes)"
+],
+"WCN": [
+"Waste Connections",
 "EEUU (otras grandes)"
 ],
 "VIK": [
 "Viking",
+"EEUU (otras grandes)"
+],
+"HMC": [
+"Honda Motor",
 "EEUU (otras grandes)"
 ]
 },
@@ -3186,12 +3194,12 @@
 "DHL",
 "Alemania"
 ],
-"DB1.DE": [
-"Deutsche Börse",
-"Alemania"
-],
 "IFX.DE": [
 "Infineon Technologies",
+"Alemania"
+],
+"DB1.DE": [
+"Deutsche Börse",
 "Alemania"
 ],
 "DBK.DE": [
@@ -3210,24 +3218,20 @@
 "Siemens Healthineers",
 "Alemania"
 ],
-"BAS.DE": [
-"BASF",
-"Alemania"
-],
 "RWE.DE": [
 "RWE",
 "Alemania"
 ],
-"P911.DE": [
-"Dr. Ing. h.c. F. Porsche",
+"BAS.DE": [
+"BASF",
 "Alemania"
 ],
 "NOA3.DE": [
 "Nokia",
 "Alemania"
 ],
-"MBG.DE": [
-"Mercedes-Benz",
+"P911.DE": [
+"Dr. Ing. h.c. F. Porsche",
 "Alemania"
 ],
 "RHM.DE": [
@@ -3238,36 +3242,36 @@
 "Henkel",
 "Alemania"
 ],
-"HNR1.DE": [
-"Hannover Rück",
+"MBG.DE": [
+"Mercedes-Benz",
 "Alemania"
 ],
-"CBK.DE": [
-"Commerzbank",
+"HNR1.DE": [
+"Hannover Rück",
 "Alemania"
 ],
 "TLX.DE": [
 "Talanx",
 "Alemania"
 ],
-"BMW.DE": [
-"Bayerische Motoren Werke",
+"DTG.DE": [
+"Daimler Truck",
 "Alemania"
 ],
-"VOW3.DE": [
-"Volkswagen",
+"CBK.DE": [
+"Commerzbank",
+"Alemania"
+],
+"BMW.DE": [
+"Bayerische Motoren Werke",
 "Alemania"
 ],
 "HEI.DE": [
 "Heidelberg Materials",
 "Alemania"
 ],
-"DTG.DE": [
-"Daimler Truck",
-"Alemania"
-],
-"FRE.DE": [
-"Fresenius",
+"VOW.DE": [
+"Volkswagen",
 "Alemania"
 ],
 "ADS.DE": [
@@ -3306,10 +3310,6 @@
 "Vonovia",
 "Alemania"
 ],
-"CON.DE": [
-"Continental",
-"Alemania"
-],
 "SY1.DE": [
 "Symrise",
 "Alemania"
@@ -3318,64 +3318,64 @@
 "DWS",
 "Alemania"
 ],
-"DHER.DE": [
-"Delivery Hero",
-"Alemania"
-],
 "G1A.DE": [
 "GEA",
+"Alemania"
+],
+"DHER.DE": [
+"Delivery Hero",
 "Alemania"
 ],
 "LHA.DE": [
 "Deutsche Lufthansa",
 "Alemania"
 ],
-"8TI.DE": [
-"Stellantis",
+"HAG.DE": [
+"Hensoldt",
 "Alemania"
 ],
 "FME.DE": [
 "Fresenius Medical Care",
 "Alemania"
 ],
-"HAG.DE": [
-"Hensoldt",
-"Alemania"
-],
 "QIA.DE": [
 "Qiagen",
 "Alemania"
 ],
-"EVK.DE": [
-"Evonik Industries",
+"8TI.DE": [
+"Stellantis",
 "Alemania"
 ],
 "NDX1.DE": [
 "Nordex",
 "Alemania"
 ],
+"EVK.DE": [
+"Evonik Industries",
+"Alemania"
+],
 "BNR.DE": [
 "Brenntag",
-"Alemania"
-],
-"PAH3.DE": [
-"Porsche Automobil",
-"Alemania"
-],
-"ZAL.DE": [
-"Zalando",
 "Alemania"
 ],
 "RAA.DE": [
 "RATIONAL",
 "Alemania"
 ],
-"TKA.DE": [
-"thyssenkrupp",
+"PAH3.DE": [
+"Porsche Automobil",
 "Alemania"
 ],
 "DWNI.DE": [
 "Deutsche Wohnen",
+"Alemania"
+],
+"TKA.DE": [
+"thyssenkrupp",
+"Alemania"
+],
+"ZAL.DE": [
+"Zalando",
 "Alemania"
 ],
 "NEM.DE": [
@@ -3398,168 +3398,156 @@
 "Fuchs",
 "Alemania"
 ],
-"NDA.DE": [
-"Aurubis",
-"Alemania"
-],
 "TKMS.DE": [
 "TKMS",
+"Alemania"
+],
+"NDA.DE": [
+"Aurubis",
 "Alemania"
 ],
 "SHA0.DE": [
 "Schaeffler",
 "Alemania"
 ],
-"IOS.DE": [
-"IONOS",
-"Alemania"
-],
 "SPG.DE": [
 "Springer Nature",
 "Alemania"
 ],
-"1U1.DE": [
-"1&1",
-"Alemania"
-],
-"UTDI.DE": [
-"United Internet",
-"Alemania"
-],
-"RRTL.DE": [
-"RTL",
-"Alemania"
-],
-"LEG.DE": [
-"LEG Immobilien",
+"IOS.DE": [
+"IONOS",
 "Alemania"
 ],
 "OHB.DE": [
 "OHB",
 "Alemania"
 ],
+"1U1.DE": [
+"1&1",
+"Alemania"
+],
+"RRTL.DE": [
+"RTL",
+"Alemania"
+],
+"UTDI.DE": [
+"United Internet",
+"Alemania"
+],
+"LEG.DE": [
+"LEG Immobilien",
+"Alemania"
+],
 "KGX.DE": [
 "KION",
-"Alemania"
-],
-"WCH.DE": [
-"Wacker Chemie",
-"Alemania"
-],
-"GIL.DE": [
-"DMG MORI",
-"Alemania"
-],
-"FIE.DE": [
-"Fielmann",
-"Alemania"
-],
-"SIX2.DE": [
-"Sixt",
-"Alemania"
-],
-"R3NK.DE": [
-"RENK",
-"Alemania"
-],
-"AG1.DE": [
-"AUTO1",
-"Alemania"
-],
-"TUI1.DE": [
-"TUI",
-"Alemania"
-],
-"PUM.DE": [
-"PUMA",
 "Alemania"
 ],
 "SOH1.DE": [
 "Soitec",
 "Alemania"
 ],
+"R3NK.DE": [
+"RENK",
+"Alemania"
+],
+"GIL.DE": [
+"DMG MORI",
+"Alemania"
+],
+"SIX2.DE": [
+"Sixt",
+"Alemania"
+],
+"FIE.DE": [
+"Fielmann",
+"Alemania"
+],
+"TUI1.DE": [
+"TUI",
+"Alemania"
+],
 "KRN.DE": [
 "Krones",
+"Alemania"
+],
+"AG1.DE": [
+"AUTO1",
 "Alemania"
 ],
 "1SXP.DE": [
 "SCHOTT Pharma",
 "Alemania"
 ],
-"AMV0.DE": [
-"Aumovio",
-"Alemania"
-],
 "AIXA.DE": [
 "AIXTRON",
+"Alemania"
+],
+"AMV0.DE": [
+"Aumovio",
 "Alemania"
 ],
 "FNTN.DE": [
 "freenet",
 "Alemania"
 ],
-"AFX.DE": [
-"Carl Zeiss Meditec",
+"SZG.DE": [
+"Salzgitter",
 "Alemania"
 ],
-"BOSS.DE": [
-"Hugo Boss",
+"AFX.DE": [
+"Carl Zeiss Meditec",
 "Alemania"
 ],
 "FTK.DE": [
 "flatexDEGIRO",
 "Alemania"
 ],
-"SZG.DE": [
-"Salzgitter",
+"BOSS.DE": [
+"Hugo Boss",
 "Alemania"
 ],
 "OBCK.DE": [
 "Ottobock",
 "Alemania"
 ],
-"TEG.DE": [
-"TAG Immobilien",
-"Alemania"
-],
-"CEC.DE": [
-"Ceconomy",
-"Alemania"
-],
-"SDF.DE": [
-"K+S",
-"Alemania"
-],
 "DRW3.DE": [
 "Drägerwerk",
 "Alemania"
 ],
-"SZU.DE": [
-"Südzucker",
+"TEG.DE": [
+"TAG Immobilien",
 "Alemania"
 ],
 "SAX.DE": [
 "Ströer",
 "Alemania"
 ],
-"GBF.DE": [
-"Bilfinger",
+"SZU.DE": [
+"Südzucker",
 "Alemania"
 ],
-"KWS.DE": [
-"KWS SAAT",
-"Alemania"
-],
-"JUN3.DE": [
-"Jungheinrich",
+"CEC.DE": [
+"Ceconomy",
 "Alemania"
 ],
 "AT1.DE": [
 "Aroundtown",
 "Alemania"
 ],
+"GBF.DE": [
+"Bilfinger",
+"Alemania"
+],
 "JEN.DE": [
 "Jenoptik",
+"Alemania"
+],
+"JUN3.DE": [
+"Jungheinrich",
+"Alemania"
+],
+"KWS.DE": [
+"KWS SAAT",
 "Alemania"
 ],
 "ALI1.DE": [
@@ -3570,56 +3558,52 @@
 "Elmos Semiconductor",
 "Alemania"
 ],
-"TNIE.DE": [
-"tonies",
-"Alemania"
-],
-"VH2.DE": [
-"Friedrich Vorwerk",
-"Alemania"
-],
 "WAF.DE": [
 "Siltronic",
-"Alemania"
-],
-"S92.DE": [
-"SMA Solar Technology",
 "Alemania"
 ],
 "DMP.DE": [
 "Dermapharm",
 "Alemania"
 ],
-"PFV.DE": [
-"Pfeiffer Vacuum Technology",
+"VH2.DE": [
+"Friedrich Vorwerk",
 "Alemania"
 ],
-"GYC.DE": [
-"Grand City Properties",
-"Alemania"
-],
-"BFSA.DE": [
-"Befesa",
-"Alemania"
-],
-"PLUN.DE": [
-"Plug Power",
-"Alemania"
-],
-"HBH.DE": [
-"HORNBACH",
+"TNIE.DE": [
+"tonies",
 "Alemania"
 ],
 "ACT0.DE": [
 "AlzChem",
 "Alemania"
 ],
-"KSB3.DE": [
-"KSB",
+"GYC.DE": [
+"Grand City Properties",
+"Alemania"
+],
+"PLUN.DE": [
+"Plug Power",
+"Alemania"
+],
+"BFSA.DE": [
+"Befesa",
 "Alemania"
 ],
 "TKCC.DE": [
 "tk accelis",
+"Alemania"
+],
+"KSB3.DE": [
+"KSB",
+"Alemania"
+],
+"YSN.DE": [
+"secunet Security Networks",
+"Alemania"
+],
+"HBH.DE": [
+"HORNBACH",
 "Alemania"
 ],
 "DEZ.DE": [
@@ -3630,10 +3614,6 @@
 "Verbio",
 "Alemania"
 ],
-"AOF.DE": [
-"ATOSS Software",
-"Alemania"
-],
 "WAC.DE": [
 "Wacker Neuson",
 "Alemania"
@@ -3642,24 +3622,32 @@
 "Redcare Pharmacy",
 "Alemania"
 ],
-"WUW.DE": [
-"Wüstenrot & Württembergische",
+"AOF.DE": [
+"ATOSS Software",
 "Alemania"
 ],
 "DEQ.DE": [
 "Deutsche EuroShop",
 "Alemania"
 ],
+"WUW.DE": [
+"Wüstenrot & Württembergische",
+"Alemania"
+],
 "MLP.DE": [
 "MLP",
 "Alemania"
 ],
-"YSN.DE": [
-"secunet Security Networks",
-"Alemania"
-],
 "SLYG.DE": [
 "Shelly",
+"Alemania"
+],
+"GXI.DE": [
+"Gerresheimer",
+"Alemania"
+],
+"PFS0.DE": [
+"PFISTERER",
 "Alemania"
 ],
 "DUE.DE": [
@@ -3670,24 +3658,16 @@
 "Kontron",
 "Alemania"
 ],
-"PFS0.DE": [
-"PFISTERER",
-"Alemania"
-],
-"ADV.DE": [
-"Adtran Networks",
-"Alemania"
-],
 "SFQ.DE": [
 "SAF-Holland",
 "Alemania"
 ],
-"GXI.DE": [
-"Gerresheimer",
-"Alemania"
-],
 "MBB.DE": [
 "MBB",
+"Alemania"
+],
+"ADV.DE": [
+"Adtran Networks",
 "Alemania"
 ],
 "CHG.DE": [
@@ -3698,24 +3678,24 @@
 "Eckert & Ziegler",
 "Alemania"
 ],
-"LXS.DE": [
-"LANXESS",
-"Alemania"
-],
 "NA9.DE": [
 "Nagarro",
+"Alemania"
+],
+"FQT.DE": [
+"Frequentis",
 "Alemania"
 ],
 "JST.DE": [
 "JOST Werke",
 "Alemania"
 ],
-"INH.DE": [
-"INDUS",
+"BKC.DE": [
+"Bkg Property",
 "Alemania"
 ],
-"FQT.DE": [
-"Frequentis",
+"INH.DE": [
+"INDUS",
 "Alemania"
 ],
 "VOS.DE": [
@@ -3730,72 +3710,100 @@
 "ZEAL Network",
 "Alemania"
 ],
-"SMHN.DE": [
-"SUSS MicroTec",
-"Alemania"
-],
 "V1NC.DE": [
 "Vincorion",
 "Alemania"
 ],
-"CWC.DE": [
-"CEWE Stiftung",
+"SMHN.DE": [
+"SUSS MicroTec",
 "Alemania"
 ],
 "EIN.DE": [
 "Einhell Germany",
 "Alemania"
 ],
-"DOU.DE": [
-"Douglas",
-"Alemania"
-],
 "2GB.DE": [
 "2G Energy",
 "Alemania"
 ],
-"TMV.DE": [
-"TeamViewer",
+"CWC.DE": [
+"CEWE Stiftung",
 "Alemania"
 ],
-"PAT.DE": [
-"PATRIZIA",
+"DOU.DE": [
+"Douglas",
 "Alemania"
 ],
 "BSL.DE": [
 "Basler",
 "Alemania"
 ],
-"SHF.DE": [
-"SNP Schneider-Neureither & Partner",
+"PAT.DE": [
+"PATRIZIA",
 "Alemania"
 ],
 "MUX.DE": [
 "Mutares",
 "Alemania"
 ],
+"SHF.DE": [
+"SNP Schneider-Neureither & Partner",
+"Alemania"
+],
+"TMV.DE": [
+"TeamViewer",
+"Alemania"
+],
 "GFT.DE": [
 "GFT Technologies",
-"Alemania"
-],
-"STO3.DE": [
-"Sto",
-"Alemania"
-],
-"PSM.DE": [
-"ProSiebenSat.1 Media",
 "Alemania"
 ],
 "1AST.DE": [
 "ASTA Energy Solutions",
 "Alemania"
 ],
-"MUM.DE": [
-"Mensch und Maschine Software",
+"PSM.DE": [
+"ProSiebenSat.1 Media",
 "Alemania"
 ],
 "PCZ.DE": [
 "ProCredit",
+"Alemania"
+],
+"STO3.DE": [
+"Sto",
+"Alemania"
+],
+"MUM.DE": [
+"Mensch und Maschine Software",
+"Alemania"
+],
+"IJ8.DE": [
+"ITM Power",
+"Alemania"
+],
+"ADN1.DE": [
+"adesso",
+"Alemania"
+],
+"EVT.DE": [
+"Evotec",
+"Alemania"
+],
+"HYQ.DE": [
+"Hypoport",
+"Alemania"
+],
+"TPE.DE": [
+"PVA TePla",
+"Alemania"
+],
+"COK.DE": [
+"Cancom",
+"Alemania"
+],
+"GLJ.DE": [
+"Grenke",
 "Alemania"
 ]
 },
@@ -3856,12 +3864,12 @@
 "Thales",
 "Francia"
 ],
-"ACA.PA": [
-"Crédit Agricole",
-"Francia"
-],
 "GLE.PA": [
 "Société Générale",
+"Francia"
+],
+"ACA.PA": [
+"Crédit Agricole",
 "Francia"
 ],
 "BN.PA": [
@@ -3888,10 +3896,6 @@
 "Dassault Systèmes",
 "Francia"
 ],
-"PUB.PA": [
-"Publicis Groupe",
-"Francia"
-],
 "VIE.PA": [
 "Veolia Environnement",
 "Francia"
@@ -3900,12 +3904,12 @@
 "Dassault Aviation",
 "Francia"
 ],
-"KER.PA": [
-"Kering",
-"Francia"
-],
 "DIM.PA": [
 "Sartorius Stedim Biotech",
+"Francia"
+],
+"KER.PA": [
+"Kering",
 "Francia"
 ],
 "CAP.PA": [
@@ -3920,10 +3924,6 @@
 "Pernod Ricard",
 "Francia"
 ],
-"ENX.PA": [
-"Euronext",
-"Francia"
-],
 "EN.PA": [
 "Bouygues",
 "Francia"
@@ -3932,12 +3932,12 @@
 "Eurofins Scientific",
 "Francia"
 ],
-"BVI.PA": [
-"Bureau Veritas",
-"Francia"
-],
 "IPN.PA": [
 "Ipsen",
+"Francia"
+],
+"BVI.PA": [
+"Bureau Veritas",
 "Francia"
 ],
 "URW.PA": [
@@ -3948,10 +3948,6 @@
 "Aeroports de Paris",
 "Francia"
 ],
-"AC.PA": [
-"Accor",
-"Francia"
-],
 "GET.PA": [
 "Getlink",
 "Francia"
@@ -3960,20 +3956,20 @@
 "Klépierre",
 "Francia"
 ],
+"AC.PA": [
+"Accor",
+"Francia"
+],
 "FGR.PA": [
 "Eiffage",
 "Francia"
 ],
-"BIM.PA": [
-"bioMérieux",
-"Francia"
-],
-"STLAP.PA": [
-"Stellantis",
-"Francia"
-],
 "BOL.PA": [
 "Bolloré",
+"Francia"
+],
+"BIM.PA": [
+"bioMérieux",
 "Francia"
 ],
 "RXL.PA": [
@@ -3988,12 +3984,16 @@
 "Sodexo",
 "Francia"
 ],
-"RNO.PA": [
-"Renault",
+"STLAP.PA": [
+"Stellantis",
 "Francia"
 ],
 "SPIE.PA": [
 "SPIE",
+"Francia"
+],
+"RNO.PA": [
+"Renault",
 "Francia"
 ],
 "AYV.PA": [
@@ -4012,20 +4012,20 @@
 "SCOR",
 "Francia"
 ],
-"DEC.PA": [
-"JCDecaux",
+"TE.PA": [
+"Technip Energies",
 "Francia"
 ],
 "ELIS.PA": [
 "Elis",
 "Francia"
 ],
-"TE.PA": [
-"Technip Energies",
-"Francia"
-],
 "EDEN.PA": [
 "Edenred",
+"Francia"
+],
+"DEC.PA": [
+"JCDecaux",
 "Francia"
 ],
 "NEX.PA": [
@@ -4040,6 +4040,10 @@
 "Gecina",
 "Francia"
 ],
+"ALO.PA": [
+"Alstom",
+"Francia"
+],
 "AKE.PA": [
 "Arkema",
 "Francia"
@@ -4048,20 +4052,24 @@
 "Vallourec",
 "Francia"
 ],
-"ALO.PA": [
-"Alstom",
-"Francia"
-],
 "FDJU.PA": [
 "FDJ United",
+"Francia"
+],
+"SOP.PA": [
+"Sopra Steria",
 "Francia"
 ],
 "TEP.PA": [
 "Teleperformance",
 "Francia"
 ],
-"SOP.PA": [
-"Sopra Steria",
+"AF.PA": [
+"Air France-KLM",
+"Francia"
+],
+"SOI.PA": [
+"Soitec",
 "Francia"
 ],
 "RUI.PA": [
@@ -4072,16 +4080,12 @@
 "L.D.C",
 "Francia"
 ],
-"AF.PA": [
-"Air France-KLM",
-"Francia"
-],
 "MF.PA": [
 "Wendel",
 "Francia"
 ],
-"SOI.PA": [
-"Soitec",
+"EXENS.PA": [
+"Exosens",
 "Francia"
 ],
 "ITP.PA": [
@@ -4100,44 +4104,40 @@
 "Virbac",
 "Francia"
 ],
-"VCT.PA": [
-"Vicat",
+"FII.PA": [
+"Lisi",
 "Francia"
 ],
 "ATE.PA": [
 "Alten",
 "Francia"
 ],
-"SK.PA": [
-"SEB",
+"VCT.PA": [
+"Vicat",
 "Francia"
 ],
-"FII.PA": [
-"Lisi",
+"SK.PA": [
+"SEB",
 "Francia"
 ],
 "TKO.PA": [
 "Tikehau Capital",
 "Francia"
 ],
-"EXENS.PA": [
-"Exosens",
-"Francia"
-],
 "FR.PA": [
 "Valeo",
 "Francia"
 ],
-"VU.PA": [
-"Vusion",
+"IDL.PA": [
+"ID Logistics",
 "Francia"
 ],
 "PLX.PA": [
 "Pluxee",
 "Francia"
 ],
-"IDL.PA": [
-"ID Logistics",
+"VRLA.PA": [
+"Verallia",
 "Francia"
 ],
 "COFA.PA": [
@@ -4148,8 +4148,12 @@
 "Trigano",
 "Francia"
 ],
-"VRLA.PA": [
-"Verallia",
+"VU.PA": [
+"Vusion",
+"Francia"
+],
+"OVH.PA": [
+"OVH Groupe",
 "Francia"
 ],
 "CARM.PA": [
@@ -4164,64 +4168,56 @@
 "Imerys",
 "Francia"
 ],
-"OVH.PA": [
-"OVH Groupe",
-"Francia"
-],
 "ETL.PA": [
 "Eutelsat Communications",
-"Francia"
-],
-"EMEIS.PA": [
-"emeis",
 "Francia"
 ],
 "SESG.PA": [
 "SES",
 "Francia"
 ],
-"ALHG.PA": [
-"Louis Hachette",
-"Francia"
-],
 "ALTA.PA": [
 "Altarea SCA",
+"Francia"
+],
+"ALHG.PA": [
+"Louis Hachette",
 "Francia"
 ],
 "ARG.PA": [
 "Argan",
 "Francia"
 ],
+"FRVIA.PA": [
+"Forvia",
+"Francia"
+],
 "RBT.PA": [
 "Robertet",
+"Francia"
+],
+"EMEIS.PA": [
+"emeis",
 "Francia"
 ],
 "PLNW.PA": [
 "Planisware SAS",
 "Francia"
 ],
-"FRVIA.PA": [
-"Forvia",
-"Francia"
-],
 "CLARI.PA": [
 "Clariane",
-"Francia"
-],
-"CRBP2.PA": [
-"Caisse Régionale de Crédit Agricole Mutuel Brie Picardie Société coopérative",
-"Francia"
-],
-"VIV.PA": [
-"Vivendi",
 "Francia"
 ],
 "STF.PA": [
 "STEF",
 "Francia"
 ],
-"IPS.PA": [
-"Ipsos",
+"VIV.PA": [
+"Vivendi",
+"Francia"
+],
+"CRBP2.PA": [
+"Caisse Régionale de Crédit Agricole Mutuel Brie Picardie Société coopérative",
 "Francia"
 ],
 "NANO.PA": [
@@ -4232,84 +4228,80 @@
 "Métropole Télévision",
 "Francia"
 ],
-"ANTIN.PA": [
-"Antin Infrastructure Partners",
-"Francia"
-],
-"PEUG.PA": [
-"Peugeot Invest",
+"IPS.PA": [
+"Ipsos",
 "Francia"
 ],
 "OPM.PA": [
 "OPmobility",
 "Francia"
 ],
-"TFI.PA": [
-"TF1",
-"Francia"
-],
-"MAU.PA": [
-"Etablissements Maurel & Prom",
+"PEUG.PA": [
+"Peugeot Invest",
 "Francia"
 ],
 "VIL.PA": [
 "VIEL & Cie",
 "Francia"
 ],
-"ELEC.PA": [
-"Électricite de Strasbourg",
+"TFI.PA": [
+"TF1",
+"Francia"
+],
+"ANTIN.PA": [
+"Antin Infrastructure Partners",
 "Francia"
 ],
 "DBG.PA": [
 "Derichebourg",
 "Francia"
 ],
+"MAU.PA": [
+"Etablissements Maurel & Prom",
+"Francia"
+],
+"ELEC.PA": [
+"Électricite de Strasbourg",
+"Francia"
+],
 "ICAD.PA": [
 "Icade",
 "Francia"
 ],
-"MEDCL.PA": [
-"MedinCell",
+"ERA.PA": [
+"ERAMET",
 "Francia"
 ],
 "VETO.PA": [
 "Vetoquinol",
 "Francia"
 ],
-"74SW.PA": [
-"74Software",
-"Francia"
-],
-"FNAC.PA": [
-"Fnac Darty",
+"MEDCL.PA": [
+"MedinCell",
 "Francia"
 ],
 "EC.PA": [
 "TotalEnergies EP Gabon",
 "Francia"
 ],
-"NAE.PA": [
-"North Atlantic Energies",
-"Francia"
-],
-"CDA.PA": [
-"Compagnie des Alpes",
+"74SW.PA": [
+"74Software",
 "Francia"
 ],
 "NRO.PA": [
 "Neurones",
 "Francia"
 ],
+"NAE.PA": [
+"North Atlantic Energies",
+"Francia"
+],
 "MERY.PA": [
 "Mercialys",
 "Francia"
 ],
-"VAC.PA": [
-"Pierre et Vacances",
-"Francia"
-],
-"GLO.PA": [
-"GL Events",
+"CDA.PA": [
+"Compagnie des Alpes",
 "Francia"
 ],
 "MRN.PA": [
@@ -4318,6 +4310,22 @@
 ],
 "WAVE.PA": [
 "Wavestone",
+"Francia"
+],
+"GLO.PA": [
+"GL Events",
+"Francia"
+],
+"VAC.PA": [
+"Pierre et Vacances",
+"Francia"
+],
+"FNAC.PA": [
+"Fnac Darty",
+"Francia"
+],
+"ALVDM.PA": [
+"Voyageurs du Monde",
 "Francia"
 ]
 },
@@ -4358,12 +4366,12 @@
 "Banca Monte dei Paschi di Siena",
 "Italia"
 ],
-"PRY.MI": [
-"Prysmian",
-"Italia"
-],
 "LDO.MI": [
 "Leonardo",
+"Italia"
+],
+"PRY.MI": [
+"Prysmian",
 "Italia"
 ],
 "TEN.MI": [
@@ -4374,16 +4382,16 @@
 "BPER Banca",
 "Italia"
 ],
+"SRG.MI": [
+"Snam",
+"Italia"
+],
 "MB.MI": [
 "Mediobanca Banca di Credito Finanziario",
 "Italia"
 ],
 "BAMI.MI": [
 "Banco BPM",
-"Italia"
-],
-"SRG.MI": [
-"Snam",
 "Italia"
 ],
 "TRN.MI": [
@@ -4414,16 +4422,12 @@
 "Moncler",
 "Italia"
 ],
-"STLAM.MI": [
-"Stellantis",
-"Italia"
-],
 "IG.MI": [
 "Italgas",
 "Italia"
 ],
-"SPM.MI": [
-"Saipem",
+"STLAM.MI": [
+"Stellantis",
 "Italia"
 ],
 "CPR.MI": [
@@ -4434,24 +4438,28 @@
 "Buzzi",
 "Italia"
 ],
-"A2A.MI": [
-"A2A",
-"Italia"
-],
 "DLG.MI": [
 "De'Longhi",
 "Italia"
 ],
-"PIRC.MI": [
-"Pirelli & C",
+"A2A.MI": [
+"A2A",
 "Italia"
 ],
 "CE.MI": [
 "Credito Emiliano",
 "Italia"
 ],
+"PIRC.MI": [
+"Pirelli & C",
+"Italia"
+],
 "INW.MI": [
 "Infrastrutture Wireless Italiane",
+"Italia"
+],
+"LTMC.MI": [
+"Lottomatica",
 "Italia"
 ],
 "BGN.MI": [
@@ -4460,10 +4468,6 @@
 ],
 "SOL.MI": [
 "SOL",
-"Italia"
-],
-"LTMC.MI": [
-"Lottomatica",
 "Italia"
 ],
 "BC.MI": [
@@ -4482,12 +4486,12 @@
 "Azimut",
 "Italia"
 ],
-"REY.MI": [
-"Reply",
-"Italia"
-],
 "FCT.MI": [
 "Fincantieri",
+"Italia"
+],
+"REY.MI": [
+"Reply",
 "Italia"
 ],
 "MAIRE.MI": [
@@ -4502,12 +4506,16 @@
 "Interpump",
 "Italia"
 ],
-"IVG.MI": [
-"Iveco",
+"AMP.MI": [
+"Amplifon",
 "Italia"
 ],
 "DIA.MI": [
 "DiaSorin",
+"Italia"
+],
+"IVG.MI": [
+"Iveco",
 "Italia"
 ],
 "DAN.MI": [
@@ -4518,8 +4526,12 @@
 "ERG",
 "Italia"
 ],
-"AMP.MI": [
-"Amplifon",
+"ENAV.MI": [
+"ENAV",
+"Italia"
+],
+"CRL.MI": [
+"Carel Industries",
 "Italia"
 ],
 "TGYM.MI": [
@@ -4530,18 +4542,6 @@
 "Iren",
 "Italia"
 ],
-"BRE.MI": [
-"Brembo",
-"Italia"
-],
-"ENAV.MI": [
-"ENAV",
-"Italia"
-],
-"CRL.MI": [
-"Carel Industries",
-"Italia"
-],
 "CEM.MI": [
 "Cementir",
 "Italia"
@@ -4550,12 +4550,12 @@
 "Webuild",
 "Italia"
 ],
-"ANIM.MI": [
-"Anima",
-"Italia"
-],
 "BDB.MI": [
 "Banco di Desio e della Brianza",
+"Italia"
+],
+"ANIM.MI": [
+"Anima",
 "Italia"
 ],
 "BFG.MI": [
@@ -4574,6 +4574,10 @@
 "OVS",
 "Italia"
 ],
+"LUVE.MI": [
+"LU-VE",
+"Italia"
+],
 "SES.MI": [
 "SeSa",
 "Italia"
@@ -4582,52 +4586,48 @@
 "Sanlorenzo",
 "Italia"
 ],
-"ICOS.MI": [
-"Intercos",
-"Italia"
-],
 "ELN.MI": [
 "EL.En",
 "Italia"
 ],
-"MOL.MI": [
-"Moltiply",
-"Italia"
-],
-"LUVE.MI": [
-"LU-VE",
+"ICOS.MI": [
+"Intercos",
 "Italia"
 ],
 "COM.MI": [
 "Comer Industries",
 "Italia"
 ],
-"CMB.MI": [
-"Cembre",
+"MOL.MI": [
+"Moltiply",
 "Italia"
 ],
-"RWAY.MI": [
-"Rai Way",
+"CMB.MI": [
+"Cembre",
 "Italia"
 ],
 "DNR.MI": [
 "Industrie De Nora",
 "Italia"
 ],
+"RWAY.MI": [
+"Rai Way",
+"Italia"
+],
 "CALT.MI": [
 "Caltagirone",
 "Italia"
 ],
-"ITM.MI": [
-"Italmobiliare",
+"NWL.MI": [
+"NewPrinces",
 "Italia"
 ],
 "GVS.MI": [
 "GVS",
 "Italia"
 ],
-"NWL.MI": [
-"NewPrinces",
+"ITM.MI": [
+"Italmobiliare",
 "Italia"
 ],
 "ARIS.MI": [
@@ -4642,8 +4642,12 @@
 "Gens Aurea",
 "Italia"
 ],
-"ICOP.MI": [
-"ICOP S.p.A. Società Benefit",
+"OS.MI": [
+"Officina Stellare",
+"Italia"
+],
+"YACHT.MI": [
+"Ferretti",
 "Italia"
 ],
 "DIS.MI": [
@@ -4654,20 +4658,16 @@
 "Philogen",
 "Italia"
 ],
-"YACHT.MI": [
-"Ferretti",
+"SFL.MI": [
+"Safilo",
+"Italia"
+],
+"ICOP.MI": [
+"ICOP S.p.A. Società Benefit",
 "Italia"
 ],
 "ARN.MI": [
 "Alerion Clean Power",
-"Italia"
-],
-"OS.MI": [
-"Officina Stellare",
-"Italia"
-],
-"SFL.MI": [
-"Safilo",
 "Italia"
 ],
 "PHN.MI": [
@@ -4680,6 +4680,14 @@
 ],
 "NXT.MI": [
 "Next Geosolutions Europe",
+"Italia"
+],
+"JUVE.MI": [
+"Juventus Football Club",
+"Italia"
+],
+"TXT.MI": [
+"TXT e-solutions",
 "Italia"
 ]
 },
@@ -4700,44 +4708,44 @@
 "ING Groep",
 "Países Bajos y Bélgica"
 ],
-"PRX.AS": [
-"Prosus",
-"Países Bajos y Bélgica"
-],
 "REN.AS": [
 "RELX",
+"Países Bajos y Bélgica"
+],
+"PRX.AS": [
+"Prosus",
 "Países Bajos y Bélgica"
 ],
 "HEIA.AS": [
 "Heineken",
 "Países Bajos y Bélgica"
 ],
-"AD.AS": [
-"Koninklijke Ahold Delhaize",
+"ABN.AS": [
+"ABN AMRO Bank",
 "Países Bajos y Bélgica"
 ],
 "UMG.AS": [
 "Universal Music",
 "Países Bajos y Bélgica"
 ],
-"ABN.AS": [
-"ABN AMRO Bank",
+"AD.AS": [
+"Koninklijke Ahold Delhaize",
 "Países Bajos y Bélgica"
 ],
 "ASM.AS": [
 "ASM International",
 "Países Bajos y Bélgica"
 ],
-"ADYEN.AS": [
-"Adyen",
+"DSFIR.AS": [
+"DSM-Firmenich",
 "Países Bajos y Bélgica"
 ],
 "PHIA.AS": [
 "Koninklijke Philips",
 "Países Bajos y Bélgica"
 ],
-"DSFIR.AS": [
-"DSM-Firmenich",
+"ADYEN.AS": [
+"Adyen",
 "Países Bajos y Bélgica"
 ],
 "NN.AS": [
@@ -4756,16 +4764,20 @@
 "HAL Trust",
 "Países Bajos y Bélgica"
 ],
-"CVC.AS": [
-"CVC Capital Partners",
-"Países Bajos y Bélgica"
-],
 "ASRNL.AS": [
 "ASR Nederland",
 "Países Bajos y Bélgica"
 ],
+"CVC.AS": [
+"CVC Capital Partners",
+"Países Bajos y Bélgica"
+],
 "EXO.AS": [
 "Exor",
+"Países Bajos y Bélgica"
+],
+"AKZA.AS": [
+"Akzo Nobel",
 "Países Bajos y Bélgica"
 ],
 "AGN.AS": [
@@ -4780,10 +4792,6 @@
 "Magnum Ice Cream",
 "Países Bajos y Bélgica"
 ],
-"AKZA.AS": [
-"Akzo Nobel",
-"Países Bajos y Bélgica"
-],
 "CSG.AS": [
 "CSG",
 "Países Bajos y Bélgica"
@@ -4796,12 +4804,12 @@
 "CTP",
 "Países Bajos y Bélgica"
 ],
-"IMCD.AS": [
-"IMCD",
-"Países Bajos y Bélgica"
-],
 "VPK.AS": [
 "Koninklijke Vopak",
+"Países Bajos y Bélgica"
+],
+"IMCD.AS": [
+"IMCD",
 "Países Bajos y Bélgica"
 ],
 "ALLFG.AS": [
@@ -4824,16 +4832,16 @@
 "Koninklijke BAM Groep",
 "Países Bajos y Bélgica"
 ],
+"THEON.AS": [
+"Theon International",
+"Países Bajos y Bélgica"
+],
 "VLK.AS": [
 "Van Lanschot Kempen",
 "Países Bajos y Bélgica"
 ],
 "HEIJM.AS": [
 "Koninklijke Heijmans",
-"Países Bajos y Bélgica"
-],
-"THEON.AS": [
-"Theon International",
 "Países Bajos y Bélgica"
 ],
 "LKFT.AS": [
@@ -4848,12 +4856,12 @@
 "TKH",
 "Países Bajos y Bélgica"
 ],
-"HAVAS.AS": [
-"Havas",
-"Países Bajos y Bélgica"
-],
 "LIGHT.AS": [
 "Signify",
+"Países Bajos y Bélgica"
+],
+"HAVAS.AS": [
+"Havas",
 "Países Bajos y Bélgica"
 ],
 "ECMPA.AS": [
@@ -4876,16 +4884,12 @@
 "Fugro",
 "Países Bajos y Bélgica"
 ],
-"OCI.AS": [
-"OCI",
+"FERGR.AS": [
+"Ferrari",
 "Países Bajos y Bélgica"
 ],
 "WHA.AS": [
 "Wereldhave",
-"Países Bajos y Bélgica"
-],
-"FERGR.AS": [
-"Ferrari",
 "Países Bajos y Bélgica"
 ],
 "PHARM.AS": [
@@ -4904,12 +4908,16 @@
 "Nedap",
 "Países Bajos y Bélgica"
 ],
+"FFARM.AS": [
+"ForFarmers",
+"Países Bajos y Bélgica"
+],
 "TRIO.AS": [
 "Triodos Bank",
 "Países Bajos y Bélgica"
 ],
-"FFARM.AS": [
-"ForFarmers",
+"TOM2.AS": [
+"TomTom",
 "Países Bajos y Bélgica"
 ],
 "SLIGR.AS": [
@@ -4920,8 +4928,8 @@
 "PostNL",
 "Países Bajos y Bélgica"
 ],
-"TOM2.AS": [
-"TomTom",
+"BRNL.AS": [
+"Brunel International",
 "Países Bajos y Bélgica"
 ],
 "ABI.BR": [
@@ -4934,14 +4942,6 @@
 ],
 "UCB.BR": [
 "UCB",
-"Países Bajos y Bélgica"
-],
-"KBC.BR": [
-"KBC",
-"Países Bajos y Bélgica"
-],
-"AGS.BR": [
-"ageas",
 "Países Bajos y Bélgica"
 ],
 "ELI.BR": [
@@ -4960,12 +4960,12 @@
 "Sofina",
 "Países Bajos y Bélgica"
 ],
-"DIE.BR": [
-"D'Ieteren",
-"Países Bajos y Bélgica"
-],
 "GBLB.BR": [
 "Groupe Bruxelles Lambert",
+"Países Bajos y Bélgica"
+],
+"DIE.BR": [
+"D'Ieteren",
 "Países Bajos y Bélgica"
 ],
 "ACKB.BR": [
@@ -4996,12 +4996,12 @@
 "Colruyt",
 "Países Bajos y Bélgica"
 ],
-"DEME.BR": [
-"DEME",
-"Países Bajos y Bélgica"
-],
 "UMI.BR": [
 "Umicore",
+"Países Bajos y Bélgica"
+],
+"DEME.BR": [
+"DEME",
 "Países Bajos y Bélgica"
 ],
 "TITC.BR": [
@@ -5028,6 +5028,10 @@
 "Melexis",
 "Países Bajos y Bélgica"
 ],
+"VGP.BR": [
+"VGP",
+"Países Bajos y Bélgica"
+],
 "PROX.BR": [
 "Proximus",
 "Países Bajos y Bélgica"
@@ -5036,28 +5040,24 @@
 "NV Bekaert",
 "Países Bajos y Bélgica"
 ],
-"VGP.BR": [
-"VGP",
+"FAGR.BR": [
+"Fagron",
 "Países Bajos y Bélgica"
 ],
 "GIMB.BR": [
 "Gimv",
 "Países Bajos y Bélgica"
 ],
-"FAGR.BR": [
-"Fagron",
-"Países Bajos y Bélgica"
-],
 "MONT.BR": [
 "Montea Comm. VA",
 "Países Bajos y Bélgica"
 ],
-"KIN.BR": [
-"Kinepolis",
-"Países Bajos y Bélgica"
-],
 "ENRGY.BR": [
 "EnergyVision",
+"Países Bajos y Bélgica"
+],
+"KIN.BR": [
+"Kinepolis",
 "Países Bajos y Bélgica"
 ],
 "XIOR.BR": [
@@ -5082,6 +5082,14 @@
 ],
 "RECT.BR": [
 "Recticel",
+"Países Bajos y Bélgica"
+],
+"WEHB.BR": [
+"Wereldhave Belgium",
+"Países Bajos y Bélgica"
+],
+"CPINV.BR": [
+"Care Property Invest",
 "Países Bajos y Bélgica"
 ]
 },
@@ -5126,10 +5134,6 @@
 "Semapa - Sociedade de Investimento e Gestão",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
-"EGL.LS": [
-"Mota-Engil",
-"Portugal, Irlanda, Austria y Finlandia"
-],
 "COR.LS": [
 "Corticeira Amorim",
 "Portugal, Irlanda, Austria y Finlandia"
@@ -5144,6 +5148,10 @@
 ],
 "IBS.LS": [
 "Ibersol",
+"Portugal, Irlanda, Austria y Finlandia"
+],
+"TDSA.LS": [
+"Teixeira Duarte",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
 "RYA.IR": [
@@ -5178,12 +5186,12 @@
 "Glenveagh Properties",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
-"IR5B.IR": [
-"Irish Continental",
-"Portugal, Irlanda, Austria y Finlandia"
-],
 "UPR.IR": [
 "Uniphar",
+"Portugal, Irlanda, Austria y Finlandia"
+],
+"IRES.IR": [
+"Irish Residential Properties REIT",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
 "NDA-FI.HE": [
@@ -5250,10 +5258,6 @@
 "Valmet",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
-"IQMX.HE": [
-"IQM Quantum Computers",
-"Portugal, Irlanda, Austria y Finlandia"
-],
 "HIAB.HE": [
 "Hiab",
 "Portugal, Irlanda, Austria y Finlandia"
@@ -5264,6 +5268,10 @@
 ],
 "HUH1V.HE": [
 "Huhtamäki",
+"Portugal, Irlanda, Austria y Finlandia"
+],
+"SENSO.HE": [
+"Sensofusion",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
 "KALMAR.HE": [
@@ -5286,10 +5294,6 @@
 "Lumo Kodit",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
-"SENSO.HE": [
-"Sensofusion",
-"Portugal, Irlanda, Austria y Finlandia"
-],
 "TYRES.HE": [
 "Nokian Renkaat",
 "Portugal, Irlanda, Austria y Finlandia"
@@ -5298,8 +5302,8 @@
 "Outokumpu",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
-"PUUILO.HE": [
-"Puuilo",
+"IQMX.HE": [
+"IQM Quantum Computers",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
 "SANOMA.HE": [
@@ -5310,16 +5314,20 @@
 "Bittium",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
+"PUUILO.HE": [
+"Puuilo",
+"Portugal, Irlanda, Austria y Finlandia"
+],
 "ALMA.HE": [
 "Alma Media",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
-"FSKRS.HE": [
-"Fiskars Oyj Abp",
-"Portugal, Irlanda, Austria y Finlandia"
-],
 "FIA1S.HE": [
 "Finnair",
+"Portugal, Irlanda, Austria y Finlandia"
+],
+"FSKRS.HE": [
+"Fiskars Oyj Abp",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
 "METSB.HE": [
@@ -5330,30 +5338,30 @@
 "Aktia Pankki",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
-"YIT.HE": [
-"YIT",
+"GRK.HE": [
+"GRK Infra",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
 "SCANFL.HE": [
 "Scanfil",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
-"GRK.HE": [
-"GRK Infra",
+"YIT.HE": [
+"YIT",
 "Portugal, Irlanda, Austria y Finlandia"
 ],
-"TTALO.HE": [
-"Terveystalo",
+"QTCOM.HE": [
+"Qt",
 "Portugal, Irlanda, Austria y Finlandia"
 ]
 },
 "Reino Unido": {
-"HSBA.L": [
-"HSBC",
-"Reino Unido"
-],
 "AZN.L": [
 "AstraZeneca",
+"Reino Unido"
+],
+"HSBA.L": [
+"HSBC",
 "Reino Unido"
 ],
 "SHEL.L": [
@@ -5364,20 +5372,20 @@
 "BHP",
 "Reino Unido"
 ],
-"ULVR.L": [
-"Unilever",
-"Reino Unido"
-],
 "RR.L": [
 "Rolls-Royce",
 "Reino Unido"
 ],
-"BATS.L": [
-"British American Tobacco",
+"ULVR.L": [
+"Unilever",
 "Reino Unido"
 ],
 "RIO.L": [
 "Rio Tinto",
+"Reino Unido"
+],
+"BATS.L": [
+"British American Tobacco",
 "Reino Unido"
 ],
 "BP.L": [
@@ -5396,20 +5404,20 @@
 "BAE Systems",
 "Reino Unido"
 ],
-"LLOY.L": [
-"Lloyds Banking",
-"Reino Unido"
-],
-"BARC.L": [
-"Barclays",
-"Reino Unido"
-],
 "GLEN.L": [
 "Glencore",
 "Reino Unido"
 ],
 "REL.L": [
 "RELX",
+"Reino Unido"
+],
+"BARC.L": [
+"Barclays",
+"Reino Unido"
+],
+"LLOY.L": [
+"Lloyds Banking",
 "Reino Unido"
 ],
 "LSEG.L": [
@@ -5428,12 +5436,12 @@
 "Standard Chartered",
 "Reino Unido"
 ],
-"RKT.L": [
-"Reckitt Benckiser",
-"Reino Unido"
-],
 "AAL.L": [
 "Anglo American",
+"Reino Unido"
+],
+"RKT.L": [
+"Reckitt Benckiser",
 "Reino Unido"
 ],
 "TSCO.L": [
@@ -5448,28 +5456,28 @@
 "Haleon",
 "Reino Unido"
 ],
-"III.L": [
-"3i Group Ord",
+"ANTO.L": [
+"Antofagasta",
 "Reino Unido"
 ],
 "EXPN.L": [
 "Experian",
 "Reino Unido"
 ],
-"ANTO.L": [
-"Antofagasta",
+"III.L": [
+"3i Group Ord",
 "Reino Unido"
 ],
 "IMB.L": [
 "Imperial Brands",
 "Reino Unido"
 ],
-"VOD.L": [
-"Vodafone Group Public",
-"Reino Unido"
-],
 "SUNB.L": [
 "Sunbelt Rentals",
+"Reino Unido"
+],
+"VOD.L": [
+"Vodafone Group Public",
 "Reino Unido"
 ],
 "PRU.L": [
@@ -5496,32 +5504,24 @@
 "NEXT",
 "Reino Unido"
 ],
-"FRES.L": [
-"Fresnillo",
+"CCH.L": [
+"Coca-Cola HBC",
 "Reino Unido"
 ],
 "LGEN.L": [
 "Legal & General",
 "Reino Unido"
 ],
-"CCH.L": [
-"Coca-Cola HBC",
-"Reino Unido"
-],
 "SMT.L": [
 "Scottish Mortgage Ord",
-"Reino Unido"
-],
-"ABF.L": [
-"Associated British Foods",
 "Reino Unido"
 ],
 "VALT.L": [
 "Valterra Platinum",
 "Reino Unido"
 ],
-"HLMA.L": [
-"Halma",
+"ABF.L": [
+"Associated British Foods",
 "Reino Unido"
 ],
 "SGRO.L": [
@@ -5532,24 +5532,24 @@
 "Admiral",
 "Reino Unido"
 ],
-"UU.L": [
-"United Utilities",
-"Reino Unido"
-],
 "INF.L": [
 "Informa",
+"Reino Unido"
+],
+"UU.L": [
+"United Utilities",
 "Reino Unido"
 ],
 "SGE.L": [
 "Sage",
 "Reino Unido"
 ],
-"AAF.L": [
-"Airtel Africa",
-"Reino Unido"
-],
 "SVT.L": [
 "Severn Trent",
+"Reino Unido"
+],
+"AAF.L": [
+"Airtel Africa",
 "Reino Unido"
 ],
 "S32.L": [
@@ -5564,6 +5564,10 @@
 "Rentokil Initial",
 "Reino Unido"
 ],
+"DPLM.L": [
+"Diploma",
+"Reino Unido"
+],
 "BNZL.L": [
 "Bunzl",
 "Reino Unido"
@@ -5572,60 +5576,48 @@
 "Magnum Ice Cream",
 "Reino Unido"
 ],
-"ITRK.L": [
-"Intertek",
-"Reino Unido"
-],
 "MKS.L": [
 "Marks and Spencer",
-"Reino Unido"
-],
-"SDLF.L": [
-"Standard Life",
-"Reino Unido"
-],
-"DPLM.L": [
-"Diploma",
-"Reino Unido"
-],
-"WISE.L": [
-"Wise",
 "Reino Unido"
 ],
 "EDV.L": [
 "Endeavour Mining",
 "Reino Unido"
 ],
-"PSON.L": [
-"Pearson",
+"SDLF.L": [
+"Standard Life",
+"Reino Unido"
+],
+"WISE.L": [
+"Wise",
 "Reino Unido"
 ],
 "MNG.L": [
 "M&G",
 "Reino Unido"
 ],
-"SBRY.L": [
-"J Sainsbury",
+"PSON.L": [
+"Pearson",
 "Reino Unido"
 ],
 "SMIN.L": [
 "Smiths",
 "Reino Unido"
 ],
-"PSH.L": [
-"Pershing Square",
+"SBRY.L": [
+"J Sainsbury",
 "Reino Unido"
 ],
 "CNA.L": [
 "Centrica",
 "Reino Unido"
 ],
-"IMI.L": [
-"IMI",
+"PSH.L": [
+"Pershing Square",
 "Reino Unido"
 ],
-"AMC.L": [
-"Airtel Mobile Commerce",
+"IMI.L": [
+"IMI",
 "Reino Unido"
 ],
 "MRO.L": [
@@ -5640,20 +5632,28 @@
 "F&C Investment Trust Ord",
 "Reino Unido"
 ],
-"KGF.L": [
-"Kingfisher",
-"Reino Unido"
-],
 "PCT.L": [
 "Polar Capital Technology Ord",
 "Reino Unido"
 ],
-"LAND.L": [
-"Land Securities",
+"AMC.L": [
+"Airtel Mobile Commerce",
 "Reino Unido"
 ],
 "WEIR.L": [
 "Weir",
+"Reino Unido"
+],
+"KGF.L": [
+"Kingfisher",
+"Reino Unido"
+],
+"BAB.L": [
+"Babcock International",
+"Reino Unido"
+],
+"LAND.L": [
+"Land Securities",
 "Reino Unido"
 ],
 "SPX.L": [
@@ -5664,24 +5664,8 @@
 "DCC Energy",
 "Reino Unido"
 ],
-"CRDA.L": [
-"Croda International",
-"Reino Unido"
-],
 "GAW.L": [
 "Games Workshop",
-"Reino Unido"
-],
-"STJ.L": [
-"St. James's Place",
-"Reino Unido"
-],
-"BAB.L": [
-"Babcock International",
-"Reino Unido"
-],
-"ICG.L": [
-"ICG",
 "Reino Unido"
 ],
 "CTEC.L": [
@@ -5696,6 +5680,14 @@
 "easyJet",
 "Reino Unido"
 ],
+"ICG.L": [
+"ICG",
+"Reino Unido"
+],
+"STJ.L": [
+"St. James's Place",
+"Reino Unido"
+],
 "SEPL.L": [
 "Seplat Energy",
 "Reino Unido"
@@ -5704,64 +5696,60 @@
 "Alliance Witan Ord",
 "Reino Unido"
 ],
-"WTB.L": [
-"Whitbread",
-"Reino Unido"
-],
 "CCC.L": [
 "Computacenter",
+"Reino Unido"
+],
+"WTB.L": [
+"Whitbread",
 "Reino Unido"
 ],
 "LMP.L": [
 "LondonMetric Property",
 "Reino Unido"
 ],
-"BLND.L": [
-"British Land",
-"Reino Unido"
-],
-"HWDN.L": [
-"Howden Joinery",
-"Reino Unido"
-],
 "WPP.L": [
 "WPP",
-"Reino Unido"
-],
-"BRBY.L": [
-"Burberry",
-"Reino Unido"
-],
-"BBOX.L": [
-"Tritax Big Box Ord",
-"Reino Unido"
-],
-"BTRW.L": [
-"Barratt Redrow",
 "Reino Unido"
 ],
 "BBY.L": [
 "Balfour Beatty",
 "Reino Unido"
 ],
+"BLND.L": [
+"British Land",
+"Reino Unido"
+],
+"ABDN.L": [
+"Aberdeen",
+"Reino Unido"
+],
+"HWDN.L": [
+"Howden Joinery",
+"Reino Unido"
+],
+"BBOX.L": [
+"Tritax Big Box Ord",
+"Reino Unido"
+],
 "AUTO.L": [
 "Autotrader",
 "Reino Unido"
 ],
-"PSN.L": [
-"Persimmon",
-"Reino Unido"
-],
-"JD.L": [
-"JD Sports Fashion",
+"BRBY.L": [
+"Burberry",
 "Reino Unido"
 ],
 "ROR.L": [
 "Rotork",
 "Reino Unido"
 ],
-"ABDN.L": [
-"Aberdeen",
+"ZEG.L": [
+"Zegona Communications",
+"Reino Unido"
+],
+"BTRW.L": [
+"Barratt Redrow",
 "Reino Unido"
 ],
 "FRAS.L": [
@@ -5776,8 +5764,16 @@
 "Rightmove",
 "Reino Unido"
 ],
-"ZEG.L": [
-"Zegona Communications",
+"JD.L": [
+"JD Sports Fashion",
+"Reino Unido"
+],
+"BPT.L": [
+"Bridgepoint",
+"Reino Unido"
+],
+"PSN.L": [
+"Persimmon",
 "Reino Unido"
 ],
 "HBR.L": [
@@ -5788,80 +5784,72 @@
 "3i Infrastructure",
 "Reino Unido"
 ],
-"BPT.L": [
-"Bridgepoint",
-"Reino Unido"
-],
-"INVP.L": [
-"Investec",
-"Reino Unido"
-],
 "RS1.L": [
 "RS",
-"Reino Unido"
-],
-"BME.L": [
-"B&M European Value Retail",
-"Reino Unido"
-],
-"MNDI.L": [
-"Mondi",
-"Reino Unido"
-],
-"HIK.L": [
-"Hikma Pharmaceuticals",
-"Reino Unido"
-],
-"SCT.L": [
-"Softcat",
-"Reino Unido"
-],
-"EMG.L": [
-"Man",
-"Reino Unido"
-],
-"RSW.L": [
-"Renishaw",
 "Reino Unido"
 ],
 "GGP.L": [
 "Greatland Resources",
 "Reino Unido"
 ],
-"IGG.L": [
-"IG",
+"INVP.L": [
+"Investec",
+"Reino Unido"
+],
+"SCT.L": [
+"Softcat",
+"Reino Unido"
+],
+"BME.L": [
+"B&M European Value Retail",
+"Reino Unido"
+],
+"HIK.L": [
+"Hikma Pharmaceuticals",
+"Reino Unido"
+],
+"RSW.L": [
+"Renishaw",
+"Reino Unido"
+],
+"MNDI.L": [
+"Mondi",
 "Reino Unido"
 ],
 "ROSE.L": [
 "Rosebank Industries",
 "Reino Unido"
 ],
-"BKG.L": [
-"Berkeley",
-"Reino Unido"
-],
-"JGGI.L": [
-"JPMorgan Global Growth & Income Ord",
-"Reino Unido"
-],
-"CTY.L": [
-"City of London Ord",
-"Reino Unido"
-],
-"ENT.L": [
-"Entain",
+"EMG.L": [
+"Man",
 "Reino Unido"
 ],
 "JMAT.L": [
 "Johnson Matthey",
 "Reino Unido"
 ],
-"RCP.L": [
-"RIT Capital Partners Ord",
+"JGGI.L": [
+"JPMorgan Global Growth & Income Ord",
+"Reino Unido"
+],
+"IGG.L": [
+"IG",
+"Reino Unido"
+],
+"CTY.L": [
+"City of London Ord",
 "Reino Unido"
 ],
 "DRX.L": [
 "Drax",
+"Reino Unido"
+],
+"ENT.L": [
+"Entain",
+"Reino Unido"
+],
+"RCP.L": [
+"RIT Capital Partners Ord",
 "Reino Unido"
 ],
 "TBCG.L": [
@@ -5872,36 +5860,36 @@
 "Cranswick",
 "Reino Unido"
 ],
-"SHC.L": [
-"Shaftesbury Capital",
-"Reino Unido"
-],
-"MTO.L": [
-"Mitie",
-"Reino Unido"
-],
-"TW.L": [
-"Taylor Wimpey",
-"Reino Unido"
-],
-"TEM.L": [
-"Templeton Emerging Mkts Invmt Tr TEMIT",
-"Reino Unido"
-],
-"HICL.L": [
-"HICL Infrastructure PLC Ord",
+"BKG.L": [
+"Berkeley",
 "Reino Unido"
 ],
 "SRP.L": [
 "Serco",
 "Reino Unido"
 ],
-"UKW.L": [
-"Greencoat UK Wind",
+"SHC.L": [
+"Shaftesbury Capital",
 "Reino Unido"
 ],
-"INPP.L": [
-"International Public Partnerships",
+"TEM.L": [
+"Templeton Emerging Mkts Invmt Tr TEMIT",
+"Reino Unido"
+],
+"MTO.L": [
+"Mitie",
+"Reino Unido"
+],
+"HICL.L": [
+"HICL Infrastructure PLC Ord",
+"Reino Unido"
+],
+"QQ.L": [
+"QinetiQ",
+"Reino Unido"
+],
+"UKW.L": [
+"Greencoat UK Wind",
 "Reino Unido"
 ],
 "QLT.L": [
@@ -5916,16 +5904,40 @@
 "Primary Health Properties",
 "Reino Unido"
 ],
-"BWY.L": [
-"Bellway",
+"INPP.L": [
+"International Public Partnerships",
+"Reino Unido"
+],
+"TW.L": [
+"Taylor Wimpey",
 "Reino Unido"
 ],
 "TATE.L": [
 "Tate & Lyle",
 "Reino Unido"
 ],
-"QQ.L": [
-"QinetiQ",
+"PNN.L": [
+"Pennon",
+"Reino Unido"
+],
+"GNC.L": [
+"Greencore",
+"Reino Unido"
+],
+"HILS.L": [
+"Hill & Smith",
+"Reino Unido"
+],
+"HTWS.L": [
+"Helios Towers",
+"Reino Unido"
+],
+"CAN.L": [
+"Canal+",
+"Reino Unido"
+],
+"AJB.L": [
+"AJ Bell",
 "Reino Unido"
 ],
 "UTG.L": [
@@ -5936,16 +5948,12 @@
 "Plus500",
 "Reino Unido"
 ],
-"GNC.L": [
-"Greencore",
+"BWY.L": [
+"Bellway",
 "Reino Unido"
 ],
-"HVPE.L": [
-"HarbourVest Global Private Equity",
-"Reino Unido"
-],
-"PNN.L": [
-"Pennon",
+"GRG.L": [
+"Greggs",
 "Reino Unido"
 ]
 },
@@ -5986,10 +5994,6 @@
 "Lonza",
 "Suiza"
 ],
-"SREN.SW": [
-"Swiss Re",
-"Suiza"
-],
 "GALD.SW": [
 "Galderma",
 "Suiza"
@@ -5998,16 +6002,20 @@
 "Holcim",
 "Suiza"
 ],
+"SREN.SW": [
+"Swiss Re",
+"Suiza"
+],
 "GIVN.SW": [
 "Givaudan",
 "Suiza"
 ],
-"SCMN.SW": [
-"Swisscom",
-"Suiza"
-],
 "SDZ.SW": [
 "Sandoz",
+"Suiza"
+],
+"SCMN.SW": [
+"Swisscom",
 "Suiza"
 ],
 "SCHP.SW": [
@@ -6046,12 +6054,12 @@
 "Amrize",
 "Suiza"
 ],
-"GEBN.SW": [
-"Geberit",
-"Suiza"
-],
 "EMSN.SW": [
 "EMS-CHEMIE",
+"Suiza"
+],
+"GEBN.SW": [
+"Geberit",
 "Suiza"
 ],
 "STMN.SW": [
@@ -6094,16 +6102,20 @@
 "BELIMO",
 "Suiza"
 ],
-"PSPN.SW": [
-"PSP Swiss Property",
+"BARN.SW": [
+"Barry Callebaut",
 "Suiza"
 ],
 "VZN.SW": [
 "VZ",
 "Suiza"
 ],
-"BARN.SW": [
-"Barry Callebaut",
+"BKW.SW": [
+"BKW",
+"Suiza"
+],
+"PSPN.SW": [
+"PSP Swiss Property",
 "Suiza"
 ],
 "AVOL.SW": [
@@ -6114,16 +6126,12 @@
 "Flughafen Zürich",
 "Suiza"
 ],
-"BKW.SW": [
-"BKW",
+"ACLN.SW": [
+"Accelleron Industries",
 "Suiza"
 ],
 "LUKN.SW": [
 "Luzerner Kantonalbank",
-"Suiza"
-],
-"ACLN.SW": [
-"Accelleron Industries",
 "Suiza"
 ],
 "SUN.SW": [
@@ -6142,10 +6150,6 @@
 "SFS",
 "Suiza"
 ],
-"TEMN.SW": [
-"Temenos",
-"Suiza"
-],
 "EMMN.SW": [
 "Emmi",
 "Suiza"
@@ -6154,16 +6158,20 @@
 "DKSH",
 "Suiza"
 ],
+"TEMN.SW": [
+"Temenos",
+"Suiza"
+],
 "SQN.SW": [
 "Swissquote",
 "Suiza"
 ],
-"GF.SW": [
-"Georg Fischer",
-"Suiza"
-],
 "VONN.SW": [
 "Vontobel",
+"Suiza"
+],
+"GF.SW": [
+"Georg Fischer",
 "Suiza"
 ],
 "BANB.SW": [
@@ -6186,88 +6194,88 @@
 "Berner Kantonalbank",
 "Suiza"
 ],
-"DESN.SW": [
-"Dottikon ES",
-"Suiza"
-],
 "SGKN.SW": [
 "St. Galler Kantonalbank",
 "Suiza"
 ],
-"LLBN.SW": [
-"Liechtensteinische Landesbank",
+"DESN.SW": [
+"Dottikon ES",
 "Suiza"
 ],
 "IFCN.SW": [
 "INFICON",
 "Suiza"
 ],
+"LLBN.SW": [
+"Liechtensteinische Landesbank",
+"Suiza"
+],
 "CLN.SW": [
 "Clariant",
-"Suiza"
-],
-"BUCN.SW": [
-"Bucher Industries",
-"Suiza"
-],
-"ALLN.SW": [
-"Allreal",
-"Suiza"
-],
-"ZUGER.SW": [
-"Zuger Kantonalbank",
 "Suiza"
 ],
 "BION.SW": [
 "BB Biotech",
 "Suiza"
 ],
+"BUCN.SW": [
+"Bucher Industries",
+"Suiza"
+],
+"ZUGER.SW": [
+"Zuger Kantonalbank",
+"Suiza"
+],
+"ALLN.SW": [
+"Allreal",
+"Suiza"
+],
 "SRAIL.SW": [
 "Stadler Rail",
-"Suiza"
-],
-"SUNN.SW": [
-"Sunrise Communications",
-"Suiza"
-],
-"SFZN.SW": [
-"Siegfried",
 "Suiza"
 ],
 "TECN.SW": [
 "Tecan",
 "Suiza"
 ],
+"HUBN.SW": [
+"Huber+Suhner",
+"Suiza"
+],
+"SFZN.SW": [
+"Siegfried",
+"Suiza"
+],
 "DOKA.SW": [
 "dormakaba",
 "Suiza"
 ],
-"HUBN.SW": [
-"Huber+Suhner",
+"SUNN.SW": [
+"Sunrise Communications",
 "Suiza"
 ],
 "SMG.SW": [
 "SMG Swiss Marketplace",
 "Suiza"
 ],
-"MOBN.SW": [
-"Mobimo",
-"Suiza"
-],
 "CMBN.SW": [
 "Cembra Money Bank",
+"Suiza"
+],
+"MOBN.SW": [
+"Mobimo",
 "Suiza"
 ],
 "ALSN.SW": [
 "ALSO",
 "Suiza"
 ],
-"WKBN.SW": [
-"Walliser Kantonalbank",
-"Suiza"
-],
 "VATN.SW": [
 "Valiant",
+"Suiza"
+],
+"WKBN.SW": [
+"Walliser Kantonalbank",
 "Suiza"
 ]
 },
@@ -6296,16 +6304,12 @@
 "Nordea Bank Abp",
 "Suecia"
 ],
-"SWED-A.ST": [
-"Swedbank",
-"Suecia"
-],
 "NOKIA-SEK.ST": [
 "Nokia",
 "Suecia"
 ],
-"ASSA-B.ST": [
-"ASSA ABLOY",
+"SWED-A.ST": [
+"Swedbank",
 "Suecia"
 ],
 "SAND.ST": [
@@ -6328,16 +6332,16 @@
 "Svenska Handelsbanken",
 "Suecia"
 ],
-"HM-B.ST": [
-"H & M Hennes & Mauritz",
-"Suecia"
-],
 "HEXA-B.ST": [
 "Hexagon",
 "Suecia"
 ],
 "EPI-A.ST": [
 "Epiroc",
+"Suecia"
+],
+"HM-B.ST": [
+"H & M Hennes & Mauritz",
 "Suecia"
 ],
 "INDU-A.ST": [
@@ -6368,24 +6372,24 @@
 "Lundin Gold",
 "Suecia"
 ],
-"EVO.ST": [
-"Evolution",
-"Suecia"
-],
 "LUMI.ST": [
 "Lundin Mining",
+"Suecia"
+],
+"EVO.ST": [
+"Evolution",
 "Suecia"
 ],
 "LUND-B.ST": [
 "L E Lundbergföretagen",
 "Suecia"
 ],
-"LATO-B.ST": [
-"Investment AB Latour",
-"Suecia"
-],
 "BOL.ST": [
 "Boliden",
+"Suecia"
+],
+"LATO-B.ST": [
+"Investment AB Latour",
 "Suecia"
 ],
 "LIFCO-B.ST": [
@@ -6420,15 +6424,7 @@
 "Securitas",
 "Suecia"
 ],
-"NIBE-B.ST": [
-"NIBE Industrier",
-"Suecia"
-],
-"SAVE.ST": [
-"Nordnet",
-"Suecia"
-],
-"SSAB-B.ST": [
+"SSAB-A.ST": [
 "SSAB",
 "Suecia"
 ],
@@ -6440,12 +6436,24 @@
 "Autoliv",
 "Suecia"
 ],
-"STE-R.ST": [
-"Stora Enso",
+"NIBE-B.ST": [
+"NIBE Industrier",
+"Suecia"
+],
+"SAVE.ST": [
+"Nordnet",
 "Suecia"
 ],
 "BEIJ-B.ST": [
 "Beijer Ref",
+"Suecia"
+],
+"STE-R.ST": [
+"Stora Enso",
+"Suecia"
+],
+"SECT-B.ST": [
+"Sectra",
 "Suecia"
 ],
 "SCA-B.ST": [
@@ -6456,28 +6464,24 @@
 "Getinge",
 "Suecia"
 ],
-"SECT-B.ST": [
-"Sectra",
-"Suecia"
-],
 "BALD-B.ST": [
 "Fastighets AB Balder",
-"Suecia"
-],
-"AXFO.ST": [
-"Axfood",
 "Suecia"
 ],
 "AZA.ST": [
 "Avanza Bank",
 "Suecia"
 ],
-"CAST.ST": [
-"Castellum",
+"AXFO.ST": [
+"Axfood",
 "Suecia"
 ],
 "MYCR.ST": [
 "Mycronic",
+"Suecia"
+],
+"CAST.ST": [
+"Castellum",
 "Suecia"
 ],
 "SWEC-B.ST": [
@@ -6488,32 +6492,32 @@
 "NOBA Bank",
 "Suecia"
 ],
-"LAGR-B.ST": [
-"Lagercrantz",
-"Suecia"
-],
 "CAMX.ST": [
 "Camurus",
 "Suecia"
 ],
-"HOLM-B.ST": [
-"Holmen",
+"LAGR-B.ST": [
+"Lagercrantz",
 "Suecia"
 ],
 "AAK.ST": [
 "AAK AB (publ.)",
 "Suecia"
 ],
+"HOLM-B.ST": [
+"Holmen",
+"Suecia"
+],
 "MCOV-B.ST": [
 "Medicover",
 "Suecia"
 ],
-"ASMDEE-B.ST": [
-"Asmodee",
-"Suecia"
-],
 "LOOMIS.ST": [
 "Loomis",
+"Suecia"
+],
+"ASMDEE-B.ST": [
+"Asmodee",
 "Suecia"
 ],
 "PNDX-B.ST": [
@@ -6528,12 +6532,12 @@
 "BioArctic",
 "Suecia"
 ],
-"HPOL-B.ST": [
-"HEXPOL",
+"ROKO-B.ST": [
+"Röko",
 "Suecia"
 ],
-"VOLCAR-B.ST": [
-"Volvo Car AB (publ.)",
+"SINCH.ST": [
+"Sinch",
 "Suecia"
 ],
 "BRAV.ST": [
@@ -6544,16 +6548,12 @@
 "International Petroleum",
 "Suecia"
 ],
-"ROKO-B.ST": [
-"Röko",
-"Suecia"
-],
-"SINCH.ST": [
-"Sinch",
-"Suecia"
-],
 "ASKER.ST": [
 "Asker Healthcare",
+"Suecia"
+],
+"VOLCAR-B.ST": [
+"Volvo Car AB (publ.)",
 "Suecia"
 ],
 "CATE.ST": [
@@ -6572,24 +6572,32 @@
 "Bufab",
 "Suecia"
 ],
-"ELUX-B.ST": [
-"AB Electrolux",
+"HMS.ST": [
+"HMS Networks",
 "Suecia"
 ],
 "MTRS.ST": [
 "Munters",
 "Suecia"
 ],
-"HMS.ST": [
-"HMS Networks",
-"Suecia"
-],
 "WIHL.ST": [
 "Wihlborgs Fastigheter",
 "Suecia"
 ],
+"VIMIAN.ST": [
+"Vimian",
+"Suecia"
+],
 "EKTA-B.ST": [
 "Elekta",
+"Suecia"
+],
+"SHOT.ST": [
+"Scandic Hotels",
+"Suecia"
+],
+"BONEX.ST": [
+"Bonesupport",
 "Suecia"
 ]
 },
@@ -6602,12 +6610,12 @@
 "DSV",
 "Dinamarca y Noruega"
 ],
-"DANSKE.CO": [
-"Danske Bank",
-"Dinamarca y Noruega"
-],
 "MAERSK-B.CO": [
 "A.P. Møller - Mærsk",
+"Dinamarca y Noruega"
+],
+"DANSKE.CO": [
+"Danske Bank",
 "Dinamarca y Noruega"
 ],
 "GMAB.CO": [
@@ -6626,10 +6634,6 @@
 "Vestas Wind Systems",
 "Dinamarca y Noruega"
 ],
-"CARL-B.CO": [
-"Carlsberg",
-"Dinamarca y Noruega"
-],
 "COLO-B.CO": [
 "Coloplast",
 "Dinamarca y Noruega"
@@ -6638,20 +6642,20 @@
 "Tryg",
 "Dinamarca y Noruega"
 ],
-"PNDORA.CO": [
-"Pandora",
+"HLUN-B.CO": [
+"H. Lundbeck",
 "Dinamarca y Noruega"
 ],
 "DEMANT.CO": [
 "Demant",
 "Dinamarca y Noruega"
 ],
-"ALSYDB.CO": [
-"AL Sydbank",
+"PNDORA.CO": [
+"Pandora",
 "Dinamarca y Noruega"
 ],
-"HLUN-B.CO": [
-"H. Lundbeck",
+"ALSYDB.CO": [
+"AL Sydbank",
 "Dinamarca y Noruega"
 ],
 "JYSK.CO": [
@@ -6670,28 +6674,24 @@
 "Ringkjøbing Landbobank",
 "Dinamarca y Noruega"
 ],
-"NKT.CO": [
-"NKT",
-"Dinamarca y Noruega"
-],
 "ROCK-B.CO": [
 "Rockwool",
-"Dinamarca y Noruega"
-],
-"FLS.CO": [
-"FLSmidth",
 "Dinamarca y Noruega"
 ],
 "AMBU-B.CO": [
 "Ambu",
 "Dinamarca y Noruega"
 ],
-"ALMB.CO": [
-"Alm. Brand",
+"FLS.CO": [
+"FLSmidth",
 "Dinamarca y Noruega"
 ],
 "TRMD-A.CO": [
 "TORM",
+"Dinamarca y Noruega"
+],
+"ALMB.CO": [
+"Alm. Brand",
 "Dinamarca y Noruega"
 ],
 "RBREW.CO": [
@@ -6718,12 +6718,12 @@
 "Zealand Pharma",
 "Dinamarca y Noruega"
 ],
-"PAAL-B.CO": [
-"Per Aarsleff",
-"Dinamarca y Noruega"
-],
 "BIOMAR.CO": [
 "BioMar",
+"Dinamarca y Noruega"
+],
+"CHEMM.CO": [
+"ChemoMetec",
 "Dinamarca y Noruega"
 ],
 "UIE.CO": [
@@ -6732,10 +6732,6 @@
 ],
 "EMBLA.CO": [
 "Embla Medical hf",
-"Dinamarca y Noruega"
-],
-"CHEMM.CO": [
-"ChemoMetec",
 "Dinamarca y Noruega"
 ],
 "DNORD.CO": [
@@ -6750,8 +6746,20 @@
 "SJF Bank",
 "Dinamarca y Noruega"
 ],
+"NTG.CO": [
+"NTG Nordic Transport",
+"Dinamarca y Noruega"
+],
 "STG.CO": [
 "Scandinavian Tobacco",
+"Dinamarca y Noruega"
+],
+"BOOZT-DKK.CO": [
+"Boozt",
+"Dinamarca y Noruega"
+],
+"GUBRA.CO": [
+"Gubra",
 "Dinamarca y Noruega"
 ],
 "EQNR.OL": [
@@ -6774,10 +6782,6 @@
 "Telenor",
 "Dinamarca y Noruega"
 ],
-"GJF.OL": [
-"Gjensidige Forsikring",
-"Dinamarca y Noruega"
-],
 "NHY.OL": [
 "Norsk Hydro",
 "Dinamarca y Noruega"
@@ -6788,10 +6792,6 @@
 ],
 "VAR.OL": [
 "Vår Energi",
-"Dinamarca y Noruega"
-],
-"FRO.OL": [
-"Frontline",
 "Dinamarca y Noruega"
 ],
 "SUBC.OL": [
@@ -6806,12 +6806,12 @@
 "Yara International",
 "Dinamarca y Noruega"
 ],
-"SB1NO.OL": [
-"SpareBank 1 Sør-Norge",
-"Dinamarca y Noruega"
-],
 "STB.OL": [
 "Storebrand",
+"Dinamarca y Noruega"
+],
+"SB1NO.OL": [
+"SpareBank 1 Sør-Norge",
 "Dinamarca y Noruega"
 ],
 "SALM.OL": [
@@ -6842,40 +6842,40 @@
 "Vend Marketplaces",
 "Dinamarca y Noruega"
 ],
-"2020.OL": [
-"2020 Bulkers",
-"Dinamarca y Noruega"
-],
 "PROT.OL": [
 "Protector Forsikring",
+"Dinamarca y Noruega"
+],
+"2020.OL": [
+"2020 Bulkers",
 "Dinamarca y Noruega"
 ],
 "WWI.OL": [
 "Wilh. Wilhelmsen",
 "Dinamarca y Noruega"
 ],
-"SBNOR.OL": [
-"Sparebanken Norge",
-"Dinamarca y Noruega"
-],
 "NOD.OL": [
 "Nordic Semiconductor",
 "Dinamarca y Noruega"
 ],
-"BWLPG.OL": [
-"BW LPG",
+"SBNOR.OL": [
+"Sparebanken Norge",
 "Dinamarca y Noruega"
 ],
 "DOFG.OL": [
 "DOF",
 "Dinamarca y Noruega"
 ],
-"VEI.OL": [
-"Veidekke",
+"BWLPG.OL": [
+"BW LPG",
 "Dinamarca y Noruega"
 ],
 "HAUTO.OL": [
 "Höegh Autoliners",
+"Dinamarca y Noruega"
+],
+"VEI.OL": [
+"Veidekke",
 "Dinamarca y Noruega"
 ],
 "OET.OL": [
@@ -6890,28 +6890,36 @@
 "Lerøy Seafood",
 "Dinamarca y Noruega"
 ],
-"BAKKA.OL": [
-"P/F Bakkafrost",
-"Dinamarca y Noruega"
-],
 "ODL.OL": [
 "Odfjell Drilling",
 "Dinamarca y Noruega"
 ],
-"TOM.OL": [
-"Tomra Systems",
+"BAKKA.OL": [
+"P/F Bakkafrost",
 "Dinamarca y Noruega"
 ],
 "CAPT.OL": [
 "Capital Tankers",
 "Dinamarca y Noruega"
 ],
+"TOM.OL": [
+"Tomra Systems",
+"Dinamarca y Noruega"
+],
 "AFG.OL": [
 "AF Gruppen",
 "Dinamarca y Noruega"
 ],
-"SNI.OL": [
-"Stolt-Nielsen",
+"SWON.OL": [
+"SoftwareOne",
+"Dinamarca y Noruega"
+],
+"CDLR.OL": [
+"Cadeler",
+"Dinamarca y Noruega"
+],
+"KIT.OL": [
+"Kitron",
 "Dinamarca y Noruega"
 ]
 },
@@ -6924,24 +6932,24 @@
 "Mitsubishi UFJ Financial",
 "Japón"
 ],
-"9983.T": [
-"Fast Retailing",
+"6501.T": [
+"Hitachi",
 "Japón"
 ],
 "6758.T": [
 "Sony",
 "Japón"
 ],
-"6098.T": [
-"Recruit",
+"9983.T": [
+"Fast Retailing",
 "Japón"
 ],
 "8316.T": [
 "Sumitomo Mitsui Financial",
 "Japón"
 ],
-"6501.T": [
-"Hitachi",
+"6098.T": [
+"Recruit",
 "Japón"
 ],
 "6857.T": [
@@ -6976,12 +6984,12 @@
 "ITOCHU",
 "Japón"
 ],
-"9432.T": [
-"NTT",
-"Japón"
-],
 "285A.T": [
 "Kioxia",
+"Japón"
+],
+"9432.T": [
+"NTT",
 "Japón"
 ],
 "8031.T": [
@@ -7000,24 +7008,20 @@
 "JAPAN POST BANK",
 "Japón"
 ],
-"7974.T": [
-"Nintendo",
-"Japón"
-],
-"9433.T": [
-"KDDI",
+"4063.T": [
+"Shin-Etsu Chemical",
 "Japón"
 ],
 "2914.T": [
 "Japan Tobacco",
 "Japón"
 ],
-"4063.T": [
-"Shin-Etsu Chemical",
-"Japón"
-],
 "6503.T": [
 "Mitsubishi Electric",
+"Japón"
+],
+"9433.T": [
+"KDDI",
 "Japón"
 ],
 "7011.T": [
@@ -7028,20 +7032,28 @@
 "Murata Manufacturing",
 "Japón"
 ],
+"7974.T": [
+"Nintendo",
+"Japón"
+],
 "7741.T": [
 "HOYA",
 "Japón"
 ],
-"8725.T": [
-"MS&AD Insurance",
+"8053.T": [
+"Sumitomo",
 "Japón"
 ],
 "8002.T": [
 "Marubeni",
 "Japón"
 ],
-"8053.T": [
-"Sumitomo",
+"8725.T": [
+"MS&AD Insurance",
+"Japón"
+],
+"6752.T": [
+"Panasonic",
 "Japón"
 ],
 "7267.T": [
@@ -7052,12 +7064,16 @@
 "Otsuka",
 "Japón"
 ],
-"6752.T": [
-"Panasonic",
+"6701.T": [
+"NEC",
 "Japón"
 ],
 "6367.T": [
 "Daikin Industries,Ltd",
+"Japón"
+],
+"6702.T": [
+"Fujitsu",
 "Japón"
 ],
 "8750.T": [
@@ -7072,88 +7088,84 @@
 "Oriental Land",
 "Japón"
 ],
-"6701.T": [
-"NEC",
-"Japón"
-],
-"6702.T": [
-"Fujitsu",
+"8015.T": [
+"Toyota Tsusho",
 "Japón"
 ],
 "8591.T": [
 "ORIX",
 "Japón"
 ],
-"8015.T": [
-"Toyota Tsusho",
-"Japón"
-],
 "5108.T": [
 "Bridgestone",
-"Japón"
-],
-"4503.T": [
-"Astellas Pharma",
-"Japón"
-],
-"6301.T": [
-"Komatsu",
 "Japón"
 ],
 "4568.T": [
 "Daiichi Sankyo",
 "Japón"
 ],
-"3382.T": [
-"Seven & i",
+"6301.T": [
+"Komatsu",
 "Japón"
 ],
-"6954.T": [
-"Fanuc",
-"Japón"
-],
-"8802.T": [
-"Mitsubishi Estate",
-"Japón"
-],
-"6902.T": [
-"DENSO",
-"Japón"
-],
-"6146.T": [
-"Disco",
+"4503.T": [
+"Astellas Pharma",
 "Japón"
 ],
 "6723.T": [
 "Renesas Electronics",
 "Japón"
 ],
-"7832.T": [
-"BANDAI NAMCO",
+"6954.T": [
+"Fanuc",
+"Japón"
+],
+"3382.T": [
+"Seven & i",
+"Japón"
+],
+"6146.T": [
+"Disco",
+"Japón"
+],
+"6902.T": [
+"DENSO",
+"Japón"
+],
+"5802.T": [
+"Sumitomo Electric Industries",
+"Japón"
+],
+"8802.T": [
+"Mitsubishi Estate",
 "Japón"
 ],
 "4901.T": [
 "FUJIFILM",
 "Japón"
 ],
+"6762.T": [
+"TDK",
+"Japón"
+],
 "8308.T": [
 "Resona",
+"Japón"
+],
+"7832.T": [
+"BANDAI NAMCO",
 "Japón"
 ],
 "9020.T": [
 "East Japan Railway",
 "Japón"
 ],
-"7269.T": [
-"Suzuki Motor",
+"7751.T": [
+"Canon",
 "Japón"
 ],
-"6762.T": [
-"TDK",
-"Japón"
-],
-"5802.T": [
-"Sumitomo Electric Industries",
+"9766.T": [
+"Konami",
 "Japón"
 ],
 "9022.T": [
@@ -7164,32 +7176,28 @@
 "Nomura",
 "Japón"
 ],
-"7751.T": [
-"Canon",
+"2802.T": [
+"Ajinomoto Co",
+"Japón"
+],
+"7269.T": [
+"Suzuki Motor",
+"Japón"
+],
+"5803.T": [
+"Fujikura",
 "Japón"
 ],
 "8801.T": [
 "Mitsui Fudosan",
 "Japón"
 ],
-"9766.T": [
-"Konami",
-"Japón"
-],
-"2802.T": [
-"Ajinomoto Co",
-"Japón"
-],
-"4543.T": [
-"Terumo",
+"4307.T": [
+"Nomura Research Institute",
 "Japón"
 ],
 "1605.T": [
 "Inpex",
-"Japón"
-],
-"4307.T": [
-"Nomura Research Institute",
 "Japón"
 ],
 "4452.T": [
@@ -7200,68 +7208,64 @@
 "SMC",
 "Japón"
 ],
-"5803.T": [
-"Fujikura",
-"Japón"
-],
-"5401.T": [
-"Nippon Steel",
+"4543.T": [
+"Terumo",
 "Japón"
 ],
 "6971.T": [
 "Kyocera",
 "Japón"
 ],
+"5401.T": [
+"Nippon Steel",
+"Japón"
+],
 "4689.T": [
 "LY",
-"Japón"
-],
-"8267.T": [
-"Aeon",
-"Japón"
-],
-"4612.T": [
-"Nippon Paint",
-"Japón"
-],
-"8830.T": [
-"Sumitomo Realty & Development",
-"Japón"
-],
-"5020.T": [
-"ENEOS",
-"Japón"
-],
-"7936.T": [
-"ASICS",
-"Japón"
-],
-"6920.T": [
-"Lasertec",
-"Japón"
-],
-"9735.T": [
-"SECOM",
 "Japón"
 ],
 "4062.T": [
 "Ibiden Co.,Ltd",
 "Japón"
 ],
-"9503.T": [
-"Kansai Electric Power",
+"4612.T": [
+"Nippon Paint",
 "Japón"
 ],
-"1925.T": [
-"Daiwa House Industry",
+"6920.T": [
+"Lasertec",
+"Japón"
+],
+"8267.T": [
+"Aeon",
+"Japón"
+],
+"5020.T": [
+"ENEOS",
+"Japón"
+],
+"8830.T": [
+"Sumitomo Realty & Development",
+"Japón"
+],
+"9735.T": [
+"SECOM",
+"Japón"
+],
+"9503.T": [
+"Kansai Electric Power",
 "Japón"
 ],
 "4507.T": [
 "Shionogi",
 "Japón"
 ],
-"6326.T": [
-"Kubota",
+"7936.T": [
+"ASICS",
+"Japón"
+],
+"1925.T": [
+"Daiwa House Industry",
 "Japón"
 ],
 "4684.T": [
@@ -7272,48 +7276,52 @@
 "Nippon Yusen Kabushiki Kaisha",
 "Japón"
 ],
-"7453.T": [
-"Ryohin Keikaku",
-"Japón"
-],
-"2502.T": [
-"Asahi",
-"Japón"
-],
 "4091.T": [
 "Nippon Sanso",
 "Japón"
 ],
-"3659.T": [
-"NEXON",
+"6326.T": [
+"Kubota",
 "Japón"
 ],
 "7013.T": [
 "IHI",
 "Japón"
 ],
-"7532.T": [
-"Pan Pacific International",
-"Japón"
-],
-"2503.T": [
-"Kirin",
-"Japón"
-],
-"6988.T": [
-"Nitto Denko",
+"2502.T": [
+"Asahi",
 "Japón"
 ],
 "4004.T": [
 "Resonac",
 "Japón"
 ],
-"8601.T": [
-"Daiwa Securities",
+"2503.T": [
+"Kirin",
+"Japón"
+],
+"3659.T": [
+"NEXON",
+"Japón"
+],
+"7453.T": [
+"Ryohin Keikaku",
+"Japón"
+],
+"6988.T": [
+"Nitto Denko",
 "Japón"
 ],
 "9104.T": [
 "Mitsui O.S.K. Lines",
+"Japón"
+],
+"1802.T": [
+"Obayashi",
+"Japón"
+],
+"7532.T": [
+"Pan Pacific International",
 "Japón"
 ]
 },
@@ -7342,12 +7350,12 @@
 "PetroChina",
 "China y Hong Kong"
 ],
-"9988.HK": [
-"Alibaba",
-"China y Hong Kong"
-],
 "0941.HK": [
 "China Mobile",
+"China y Hong Kong"
+],
+"9988.HK": [
+"Alibaba",
 "China y Hong Kong"
 ],
 "3750.HK": [
@@ -7378,14 +7386,6 @@
 "Midea",
 "China y Hong Kong"
 ],
-"1810.HK": [
-"Xiaomi",
-"China y Hong Kong"
-],
-"3308.HK": [
-"Zhongji Innolight",
-"China y Hong Kong"
-],
 "2899.HK": [
 "Zijin Mining",
 "China y Hong Kong"
@@ -7398,6 +7398,14 @@
 "China Life Insurance",
 "China y Hong Kong"
 ],
+"3308.HK": [
+"Zhongji Innolight",
+"China y Hong Kong"
+],
+"1810.HK": [
+"Xiaomi",
+"China y Hong Kong"
+],
 "2359.HK": [
 "WuXi AppTec",
 "China y Hong Kong"
@@ -7406,16 +7414,16 @@
 "China Petroleum & Chemical",
 "China y Hong Kong"
 ],
-"1211.HK": [
-"BYD",
+"9633.HK": [
+"Nongfu Spring",
 "China y Hong Kong"
 ],
 "9999.HK": [
 "NetEase",
 "China y Hong Kong"
 ],
-"9633.HK": [
-"Nongfu Spring",
+"1211.HK": [
+"BYD",
 "China y Hong Kong"
 ],
 "2388.HK": [
@@ -7426,16 +7434,20 @@
 "Hong Kong Exchanges and Clearing",
 "China y Hong Kong"
 ],
-"0981.HK": [
-"Semiconductor Manufacturing International",
-"China y Hong Kong"
-],
 "0998.HK": [
 "China CITIC Bank",
 "China y Hong Kong"
 ],
+"0981.HK": [
+"Semiconductor Manufacturing International",
+"China y Hong Kong"
+],
 "2888.HK": [
 "Standard Chartered",
+"China y Hong Kong"
+],
+"6160.HK": [
+"BeOne Medicines",
 "China y Hong Kong"
 ],
 "3690.HK": [
@@ -7446,16 +7458,8 @@
 "China Telecom",
 "China y Hong Kong"
 ],
-"2475.HK": [
-"Luxshare Precision Industry",
-"China y Hong Kong"
-],
 "0019.HK": [
 "Swire Pacific",
-"China y Hong Kong"
-],
-"6160.HK": [
-"BeOne Medicines",
 "China y Hong Kong"
 ],
 "2328.HK": [
@@ -7466,20 +7470,24 @@
 "CITIC",
 "China y Hong Kong"
 ],
-"6030.HK": [
-"CITIC Securities",
+"2475.HK": [
+"Luxshare Precision Industry",
 "China y Hong Kong"
 ],
 "0016.HK": [
 "Sun Hung Kai Properties",
 "China y Hong Kong"
 ],
-"2259.HK": [
-"Zijin Gold International",
+"6030.HK": [
+"CITIC Securities",
 "China y Hong Kong"
 ],
 "1276.HK": [
 "Jiangsu Hengrui Pharmaceuticals Co.,Ltd",
+"China y Hong Kong"
+],
+"2259.HK": [
+"Zijin Gold International",
 "China y Hong Kong"
 ],
 "9618.HK": [
@@ -7490,152 +7498,152 @@
 "COSCO SHIPPING",
 "China y Hong Kong"
 ],
-"2601.HK": [
-"China Pacific Insurance (Group)",
+"0669.HK": [
+"Techtronic Industries",
 "China y Hong Kong"
 ],
 "0001.HK": [
 "CK Hutchison",
 "China y Hong Kong"
 ],
-"0669.HK": [
-"Techtronic Industries",
-"China y Hong Kong"
-],
-"3993.HK": [
-"CMOC",
+"2601.HK": [
+"China Pacific Insurance (Group)",
 "China y Hong Kong"
 ],
 "0992.HK": [
 "Lenovo",
 "China y Hong Kong"
 ],
-"2020.HK": [
-"ANTA Sports Products",
+"3993.HK": [
+"CMOC",
 "China y Hong Kong"
 ],
-"1339.HK": [
-"People's Insurance Company (Group) of China",
+"2020.HK": [
+"ANTA Sports Products",
 "China y Hong Kong"
 ],
 "2714.HK": [
 "Muyuan Foods",
 "China y Hong Kong"
 ],
-"2611.HK": [
-"Guotai Haitong Securities",
+"1339.HK": [
+"People's Insurance Company (Group) of China",
 "China y Hong Kong"
 ],
 "3692.HK": [
 "Hansoh Pharmaceutical",
 "China y Hong Kong"
 ],
-"6690.HK": [
-"Haier Smart Home",
-"China y Hong Kong"
-],
-"0066.HK": [
-"MTR",
-"China y Hong Kong"
-],
-"0002.HK": [
-"CLP",
-"China y Hong Kong"
-],
-"1109.HK": [
-"China Resources Land",
-"China y Hong Kong"
-],
-"9961.HK": [
-"Trip.com",
-"China y Hong Kong"
-],
-"2338.HK": [
-"Weichai Power",
+"2611.HK": [
+"Guotai Haitong Securities",
 "China y Hong Kong"
 ],
 "6809.HK": [
 "Montage Technology",
 "China y Hong Kong"
 ],
-"9992.HK": [
-"Pop Mart International",
+"6690.HK": [
+"Haier Smart Home",
 "China y Hong Kong"
 ],
-"1347.HK": [
-"Hua Hong Grace Semiconductor",
+"1109.HK": [
+"China Resources Land",
 "China y Hong Kong"
 ],
-"2269.HK": [
-"WuXi Biologics (Cayman)",
+"0002.HK": [
+"CLP",
 "China y Hong Kong"
 ],
-"2384.HK": [
-"Suzhou Dongshan Precision Manufacturing",
+"9961.HK": [
+"Trip.com",
+"China y Hong Kong"
+],
+"0066.HK": [
+"MTR",
 "China y Hong Kong"
 ],
 "1038.HK": [
 "CK Infrastructure",
 "China y Hong Kong"
 ],
-"9888.HK": [
-"Baidu",
+"2269.HK": [
+"WuXi Biologics (Cayman)",
 "China y Hong Kong"
 ],
-"2513.HK": [
-"Z.AI",
-"China y Hong Kong"
-],
-"1113.HK": [
-"CK Asset",
-"China y Hong Kong"
-],
-"6818.HK": [
-"China Everbright Bank",
-"China y Hong Kong"
-],
-"1378.HK": [
-"China Hongqiao",
+"2338.HK": [
+"Weichai Power",
 "China y Hong Kong"
 ],
 "3986.HK": [
 "GigaDevice Semiconductor",
 "China y Hong Kong"
 ],
+"2513.HK": [
+"Z.AI",
+"China y Hong Kong"
+],
+"9992.HK": [
+"Pop Mart International",
+"China y Hong Kong"
+],
+"1113.HK": [
+"CK Asset",
+"China y Hong Kong"
+],
 "1816.HK": [
 "CGN Power",
 "China y Hong Kong"
 ],
-"3288.HK": [
-"Foshan Haitian Flavouring and Food",
+"9888.HK": [
+"Baidu",
+"China y Hong Kong"
+],
+"6818.HK": [
+"China Everbright Bank",
 "China y Hong Kong"
 ],
 "0762.HK": [
 "China Unicom (Hong Kong)",
 "China y Hong Kong"
 ],
+"3288.HK": [
+"Foshan Haitian Flavouring and Food",
+"China y Hong Kong"
+],
 "1766.HK": [
 "CRRC",
+"China y Hong Kong"
+],
+"1378.HK": [
+"China Hongqiao",
+"China y Hong Kong"
+],
+"2384.HK": [
+"Suzhou Dongshan Precision Manufacturing",
 "China y Hong Kong"
 ],
 "2423.HK": [
 "KE",
 "China y Hong Kong"
 ],
-"0788.HK": [
-"China Tower",
-"China y Hong Kong"
-],
 "1801.HK": [
 "Innovent Biologics",
 "China y Hong Kong"
 ],
-"6936.HK": [
-"S.F",
+"1972.HK": [
+"Swire Properties",
 "China y Hong Kong"
 ],
-"0027.HK": [
-"Galaxy Entertainment",
+"0788.HK": [
+"China Tower",
+"China y Hong Kong"
+],
+"1347.HK": [
+"Hua Hong Grace Semiconductor",
+"China y Hong Kong"
+],
+"6936.HK": [
+"S.F",
 "China y Hong Kong"
 ]
 },
@@ -7652,6 +7660,10 @@
 "SK Square",
 "Corea del Sur y Taiwán"
 ],
+"009150.KS": [
+"Samsung Electro-Mechanics",
+"Corea del Sur y Taiwán"
+],
 "373220.KS": [
 "LG Energy Solution",
 "Corea del Sur y Taiwán"
@@ -7664,10 +7676,6 @@
 "Samsung Biologics Co.,Ltd",
 "Corea del Sur y Taiwán"
 ],
-"009150.KS": [
-"Samsung Electro-Mechanics",
-"Corea del Sur y Taiwán"
-],
 "105560.KS": [
 "KB Financial",
 "Corea del Sur y Taiwán"
@@ -7676,12 +7684,12 @@
 "Celltrion",
 "Corea del Sur y Taiwán"
 ],
-"028260.KS": [
-"Samsung C&T",
-"Corea del Sur y Taiwán"
-],
 "032830.KS": [
 "Samsung Life Insurance",
+"Corea del Sur y Taiwán"
+],
+"028260.KS": [
+"Samsung C&T",
 "Corea del Sur y Taiwán"
 ],
 "055550.KS": [
@@ -7692,28 +7700,24 @@
 "Kia",
 "Corea del Sur y Taiwán"
 ],
-"006400.KS": [
-"Samsung SDI",
-"Corea del Sur y Taiwán"
-],
 "012450.KS": [
 "Hanwha Aerospace",
+"Corea del Sur y Taiwán"
+],
+"006400.KS": [
+"Samsung SDI",
 "Corea del Sur y Taiwán"
 ],
 "086790.KS": [
 "Hana Financial",
 "Corea del Sur y Taiwán"
 ],
-"012330.KS": [
-"Hyundai Mobis Co.,Ltd",
-"Corea del Sur y Taiwán"
-],
 "034020.KS": [
 "Doosan Enerbility",
 "Corea del Sur y Taiwán"
 ],
-"329180.KS": [
-"HD Hyundai Heavy Industries",
+"012330.KS": [
+"Hyundai Mobis Co.,Ltd",
 "Corea del Sur y Taiwán"
 ],
 "034730.KS": [
@@ -7724,16 +7728,24 @@
 "LG Electronics",
 "Corea del Sur y Taiwán"
 ],
+"329180.KS": [
+"HD Hyundai Heavy Industries",
+"Corea del Sur y Taiwán"
+],
 "035420.KS": [
 "NAVER",
 "Corea del Sur y Taiwán"
 ],
-"316140.KS": [
-"Woori Financial",
-"Corea del Sur y Taiwán"
-],
 "000810.KS": [
 "Samsung Fire & Marine Insurance",
+"Corea del Sur y Taiwán"
+],
+"010120.KS": [
+"LS ELECTRIC",
+"Corea del Sur y Taiwán"
+],
+"316140.KS": [
+"Woori Financial",
 "Corea del Sur y Taiwán"
 ],
 "011200.KS": [
@@ -7744,60 +7756,56 @@
 "Meritz Financial",
 "Corea del Sur y Taiwán"
 ],
-"005490.KS": [
-"POSCO",
-"Corea del Sur y Taiwán"
-],
-"033780.KS": [
-"KT&G",
-"Corea del Sur y Taiwán"
-],
-"010120.KS": [
-"LS ELECTRIC",
-"Corea del Sur y Taiwán"
-],
-"051910.KS": [
-"LG Chem",
-"Corea del Sur y Taiwán"
-],
-"180640.KS": [
-"Hanjin Kal",
-"Corea del Sur y Taiwán"
-],
-"015760.KS": [
-"Korea Electric Power",
-"Corea del Sur y Taiwán"
-],
-"010130.KS": [
-"Korea Zinc",
-"Corea del Sur y Taiwán"
-],
-"096770.KS": [
-"SK Innovation",
-"Corea del Sur y Taiwán"
-],
-"009540.KS": [
-"HD Korea Shipbuilding & Offshore Engineering",
-"Corea del Sur y Taiwán"
-],
 "298040.KS": [
 "Hyosung Heavy Industries",
+"Corea del Sur y Taiwán"
+],
+"005490.KS": [
+"POSCO",
 "Corea del Sur y Taiwán"
 ],
 "018260.KS": [
 "Samsung SDS",
 "Corea del Sur y Taiwán"
 ],
-"003670.KS": [
-"Posco Future M",
+"010130.KS": [
+"Korea Zinc",
+"Corea del Sur y Taiwán"
+],
+"033780.KS": [
+"KT&G",
+"Corea del Sur y Taiwán"
+],
+"051910.KS": [
+"LG Chem",
+"Corea del Sur y Taiwán"
+],
+"009540.KS": [
+"HD Korea Shipbuilding & Offshore Engineering",
+"Corea del Sur y Taiwán"
+],
+"096770.KS": [
+"SK Innovation",
 "Corea del Sur y Taiwán"
 ],
 "042700.KS": [
 "HANMI Semiconductor",
 "Corea del Sur y Taiwán"
 ],
+"003670.KS": [
+"Posco Future M",
+"Corea del Sur y Taiwán"
+],
 "086280.KS": [
 "Hyundai Glovis",
+"Corea del Sur y Taiwán"
+],
+"024110.KS": [
+"Industrial Bank of Korea",
+"Corea del Sur y Taiwán"
+],
+"180640.KS": [
+"Hanjin Kal",
 "Corea del Sur y Taiwán"
 ],
 "2330.TW": [
@@ -7820,68 +7828,76 @@
 "ASE Technology",
 "Corea del Sur y Taiwán"
 ],
-"2881.TW": [
-"Fubon Financial",
-"Corea del Sur y Taiwán"
-],
 "1303.TW": [
 "Nan Ya Plastics",
 "Corea del Sur y Taiwán"
 ],
-"2882.TW": [
-"Cathay Financial",
-"Corea del Sur y Taiwán"
-],
-"2891.TW": [
-"CTBC Financial",
+"2881.TW": [
+"Fubon Financial",
 "Corea del Sur y Taiwán"
 ],
 "2383.TW": [
 "Elite Material",
 "Corea del Sur y Taiwán"
 ],
-"2412.TW": [
-"Chunghwa Telecom",
-"Corea del Sur y Taiwán"
-],
-"2382.TW": [
-"Quanta Computer",
-"Corea del Sur y Taiwán"
-],
-"3017.TW": [
-"Asia Vital Components",
-"Corea del Sur y Taiwán"
-],
-"2303.TW": [
-"United Microelectronics",
-"Corea del Sur y Taiwán"
-],
-"2408.TW": [
-"Nanya Technology",
+"2882.TW": [
+"Cathay Financial",
 "Corea del Sur y Taiwán"
 ],
 "3037.TW": [
 "Unimicron Technology",
 "Corea del Sur y Taiwán"
 ],
+"2891.TW": [
+"CTBC Financial",
+"Corea del Sur y Taiwán"
+],
+"2412.TW": [
+"Chunghwa Telecom",
+"Corea del Sur y Taiwán"
+],
+"2408.TW": [
+"Nanya Technology",
+"Corea del Sur y Taiwán"
+],
+"2303.TW": [
+"United Microelectronics",
+"Corea del Sur y Taiwán"
+],
+"3017.TW": [
+"Asia Vital Components",
+"Corea del Sur y Taiwán"
+],
+"2382.TW": [
+"Quanta Computer",
+"Corea del Sur y Taiwán"
+],
 "6669.TW": [
 "Wiwynn",
+"Corea del Sur y Taiwán"
+],
+"3443.TW": [
+"Global Unichip",
 "Corea del Sur y Taiwán"
 ],
 "2885.TW": [
 "Yuanta Financial",
 "Corea del Sur y Taiwán"
 ],
-"2887.TW": [
-"TS Financial",
-"Corea del Sur y Taiwán"
-],
 "2345.TW": [
 "Accton Technology",
 "Corea del Sur y Taiwán"
 ],
+"2887.TW": [
+"TS Financial",
+"Corea del Sur y Taiwán"
+],
 "6505.TW": [
 "Formosa Petrochemical",
+"Corea del Sur y Taiwán"
+],
+"2327.TW": [
+"Yageo",
 "Corea del Sur y Taiwán"
 ],
 "3653.TW": [
@@ -7892,20 +7908,20 @@
 "E.SUN Financial",
 "Corea del Sur y Taiwán"
 ],
-"2327.TW": [
-"Yageo",
-"Corea del Sur y Taiwán"
-],
 "2886.TW": [
 "Mega Financial",
 "Corea del Sur y Taiwán"
 ],
-"3443.TW": [
-"Global Unichip",
-"Corea del Sur y Taiwán"
-],
 "2059.TW": [
 "King Slide Works",
+"Corea del Sur y Taiwán"
+],
+"2890.TW": [
+"SinoPac Financial",
+"Corea del Sur y Taiwán"
+],
+"7769.TW": [
+"Hon. Precision",
 "Corea del Sur y Taiwán"
 ],
 "2357.TW": [
@@ -7916,66 +7932,54 @@
 "Hua Nan Financial",
 "Corea del Sur y Taiwán"
 ],
-"3231.TW": [
-"Wistron",
-"Corea del Sur y Taiwán"
-],
 "3008.TW": [
 "Largan Precision",
-"Corea del Sur y Taiwán"
-],
-"7769.TW": [
-"Hon. Precision",
-"Corea del Sur y Taiwán"
-],
-"2890.TW": [
-"SinoPac Financial",
 "Corea del Sur y Taiwán"
 ],
 "2603.TW": [
 "Evergreen Marine Corporation (Taiwan)",
 "Corea del Sur y Taiwán"
 ],
-"2395.TW": [
-"Advantech",
+"3231.TW": [
+"Wistron",
 "Corea del Sur y Taiwán"
 ],
 "2892.TW": [
 "First Financial",
 "Corea del Sur y Taiwán"
 ],
-"2883.TW": [
-"KGI Financial",
+"2360.TW": [
+"Chroma ATE",
 "Corea del Sur y Taiwán"
 ],
-"2368.TW": [
-"Gold Circuit Electronics",
+"2395.TW": [
+"Advantech",
+"Corea del Sur y Taiwán"
+],
+"2344.TW": [
+"Winbond Electronics",
 "Corea del Sur y Taiwán"
 ],
 "6446.TW": [
 "PharmaEssentia",
 "Corea del Sur y Taiwán"
 ],
-"2344.TW": [
-"Winbond Electronics",
+"2883.TW": [
+"KGI Financial",
 "Corea del Sur y Taiwán"
 ]
 },
 "India": {
-"RELIANCE.NS": [
-"Reliance Industries",
-"India"
-],
 "HDFCBANK.NS": [
 "HDFC Bank",
 "India"
 ],
-"BHARTIARTL.NS": [
-"Bharti Airtel",
-"India"
-],
 "JPL.NS": [
 "Jio Platforms",
+"India"
+],
+"BHARTIARTL.NS": [
+"Bharti Airtel",
 "India"
 ],
 "ICICIBANK.NS": [
@@ -7986,10 +7990,6 @@
 "State Bank of India",
 "India"
 ],
-"TCS.NS": [
-"Tata Consultancy Services",
-"India"
-],
 "BAJFINANCE.NS": [
 "Bajaj Finance",
 "India"
@@ -7998,16 +7998,20 @@
 "Larsen & Toubro",
 "India"
 ],
-"HINDUNILVR.NS": [
-"Hindustan Unilever",
-"India"
-],
 "KOTAKBANK.NS": [
 "Kotak Mahindra Bank",
 "India"
 ],
+"HINDUNILVR.NS": [
+"Hindustan Unilever",
+"India"
+],
 "INFY.NS": [
 "Infosys",
+"India"
+],
+"AXISBANK.NS": [
+"Axis Bank",
 "India"
 ],
 "SUNPHARMA.NS": [
@@ -8022,44 +8026,44 @@
 "Maruti Suzuki India",
 "India"
 ],
-"AXISBANK.NS": [
-"Axis Bank",
+"M&M.NS": [
+"Mahindra & Mahindra",
 "India"
 ],
 "TITAN.NS": [
 "Titan",
 "India"
 ],
-"M&M.NS": [
-"Mahindra & Mahindra",
+"HCLTECH.NS": [
+"HCL Technologies",
 "India"
 ],
 "ADANIPOWER.NS": [
 "Adani Power",
 "India"
 ],
-"HCLTECH.NS": [
-"HCL Technologies",
-"India"
-],
 "ITC.NS": [
 "ITC",
-"India"
-],
-"ULTRACEMCO.NS": [
-"UltraTech Cement",
-"India"
-],
-"ADANIENT.NS": [
-"Adani Enterprises",
 "India"
 ],
 "HAL.NS": [
 "Hindustan Aeronautics",
 "India"
 ],
+"ADANIENT.NS": [
+"Adani Enterprises",
+"India"
+],
+"ULTRACEMCO.NS": [
+"UltraTech Cement",
+"India"
+],
 "ETERNAL.NS": [
 "Eternal",
+"India"
+],
+"DIVISLAB.NS": [
+"Divi's Laboratories",
 "India"
 ],
 "JSWSTEEL.NS": [
@@ -8070,10 +8074,6 @@
 "NTPC",
 "India"
 ],
-"DIVISLAB.NS": [
-"Divi's Laboratories",
-"India"
-],
 "BEL.NS": [
 "Bharat Electronics",
 "India"
@@ -8082,12 +8082,12 @@
 "Bajaj Finserv",
 "India"
 ],
-"BAJAJ-AUTO.NS": [
-"Bajaj Auto",
-"India"
-],
 "ONGC.NS": [
 "Oil and Natural Gas",
+"India"
+],
+"BAJAJ-AUTO.NS": [
+"Bajaj Auto",
 "India"
 ],
 "LICI.NS": [
@@ -8098,12 +8098,12 @@
 "Nestlé India",
 "India"
 ],
-"POWERGRID.NS": [
-"Power Grid Corporation of India",
-"India"
-],
 "ASIANPAINT.NS": [
 "Asian Paints",
+"India"
+],
+"POWERGRID.NS": [
+"Power Grid Corporation of India",
 "India"
 ],
 "COALINDIA.NS": [
@@ -8126,44 +8126,36 @@
 "InterGlobe Aviation",
 "India"
 ],
-"ADANIGREEN.NS": [
-"Adani Green Energy",
-"India"
-],
 "SHRIRAMFIN.NS": [
 "Shriram Finance",
-"India"
-],
-"TVSMOTOR.NS": [
-"TVS Motor",
 "India"
 ],
 "GRASIM.NS": [
 "Grasim Industries",
 "India"
 ],
-"HINDALCO.NS": [
-"Hindalco Industries",
-"India"
-],
 "TATASTEEL.NS": [
 "Tata Steel",
 "India"
 ],
-"IOC.NS": [
-"Indian Oil",
+"HINDALCO.NS": [
+"Hindalco Industries",
 "India"
 ],
 "DLF.NS": [
 "DLF",
 "India"
 ],
-"TORNTPHARM.NS": [
-"Torrent Pharmaceuticals",
+"ADANIGREEN.NS": [
+"Adani Green Energy",
 "India"
 ],
 "WIPRO.NS": [
 "Wipro",
+"India"
+],
+"TORNTPHARM.NS": [
+"Torrent Pharmaceuticals",
 "India"
 ],
 "SBILIFE.NS": [
@@ -8186,20 +8178,36 @@
 "Punjab National Bank",
 "India"
 ],
+"TECHM.NS": [
+"Tech Mahindra",
+"India"
+],
+"BSE.NS": [
+"BSE",
+"India"
+],
 "ADANIENSOL.NS": [
 "Adani Energy Solutions",
 "India"
 ],
-"HYUNDAI.NS": [
-"Hyundai Motor India",
+"TMCV.NS": [
+"Tata Motors",
+"India"
+],
+"UNIONBANK.NS": [
+"Union Bank of India",
 "India"
 ],
 "PIDILITIND.NS": [
 "Pidilite Industries",
 "India"
 ],
-"UNIONBANK.NS": [
-"Union Bank of India",
+"ABB.NS": [
+"ABB India",
+"India"
+],
+"VAML.NS": [
+"Vedanta Aluminium Metal",
 "India"
 ]
 },
@@ -8220,10 +8228,6 @@
 "Westpac Banking",
 "Australia"
 ],
-"ANZ.AX": [
-"ANZ",
-"Australia"
-],
 "NAB.AX": [
 "National Australia Bank",
 "Australia"
@@ -8240,10 +8244,6 @@
 "Wesfarmers",
 "Australia"
 ],
-"MQG.AX": [
-"Macquarie",
-"Australia"
-],
 "WDS.AX": [
 "Woodside Energy",
 "Australia"
@@ -8254,10 +8254,6 @@
 ],
 "TLS.AX": [
 "Telstra",
-"Australia"
-],
-"WOW.AX": [
-"Woolworths",
 "Australia"
 ],
 "TCL.AX": [
@@ -8280,12 +8276,12 @@
 "Northern Star Resources",
 "Australia"
 ],
-"SIG.AX": [
-"Sigma Healthcare",
-"Australia"
-],
 "SGH.AX": [
 "SGH",
+"Australia"
+],
+"SIG.AX": [
+"Sigma Healthcare",
 "Australia"
 ],
 "BXB.AX": [
@@ -8296,20 +8292,12 @@
 "Coles",
 "Australia"
 ],
-"STO.AX": [
-"Santos",
-"Australia"
-],
-"CPU.AX": [
-"Computershare",
+"EVN.AX": [
+"Evolution Mining",
 "Australia"
 ],
 "JHX.AX": [
 "James Hardie Industries",
-"Australia"
-],
-"EVN.AX": [
-"Evolution Mining",
 "Australia"
 ],
 "FPH.AX": [
@@ -8324,16 +8312,20 @@
 "Pro Medicus",
 "Australia"
 ],
-"ORG.AX": [
-"Origin Energy",
-"Australia"
-],
 "IAG.AX": [
 "Insurance Australia",
 "Australia"
 ],
+"ORG.AX": [
+"Origin Energy",
+"Australia"
+],
 "REA.AX": [
 "REA",
+"Australia"
+],
+"WTC.AX": [
+"WiseTech Global",
 "Australia"
 ],
 "S32.AX": [
@@ -8344,10 +8336,6 @@
 "Scentre",
 "Australia"
 ],
-"WTC.AX": [
-"WiseTech Global",
-"Australia"
-],
 "SOL.AX": [
 "Washington H. Soul Pattinson",
 "Australia"
@@ -8356,32 +8344,36 @@
 "Medibank Private",
 "Australia"
 ],
+"GMD.AX": [
+"Genesis Minerals",
+"Australia"
+],
 "AAI.AX": [
 "Alcoa",
-"Australia"
-],
-"QAN.AX": [
-"Qantas Airways",
-"Australia"
-],
-"BSL.AX": [
-"BlueScope Steel",
 "Australia"
 ],
 "LYC.AX": [
 "Lynas Rare Earths",
 "Australia"
 ],
-"ASX.AX": [
-"ASX",
+"QAN.AX": [
+"Qantas Airways",
 "Australia"
 ],
 "XRO.AX": [
 "Xero",
 "Australia"
 ],
+"ASX.AX": [
+"ASX",
+"Australia"
+],
 "AIA.AX": [
 "Auckland International Airport",
+"Australia"
+],
+"RHC.AX": [
+"Ramsay Health Care",
 "Australia"
 ],
 "TLC.AX": [
@@ -8392,32 +8384,28 @@
 "Reece",
 "Australia"
 ],
-"RHC.AX": [
-"Ramsay Health Care",
-"Australia"
-],
 "VCX.AX": [
 "Vicinity Centres",
 "Australia"
 ],
-"IFT.AX": [
-"Infratil",
-"Australia"
-],
-"SHL.AX": [
-"Sonic Healthcare",
+"CDA.AX": [
+"Codan",
 "Australia"
 ],
 "SGP.AX": [
 "Stockland",
 "Australia"
 ],
-"TNE.AX": [
-"Technology One",
-"Australia"
-],
 "DPM.AX": [
 "DPM Metals",
+"Australia"
+],
+"SHL.AX": [
+"Sonic Healthcare",
+"Australia"
+],
+"IFT.AX": [
+"Infratil",
 "Australia"
 ],
 "CHC.AX": [
@@ -8428,12 +8416,16 @@
 "Orica",
 "Australia"
 ],
-"CAR.AX": [
-"CAR",
+"TNE.AX": [
+"Technology One",
 "Australia"
 ],
 "COH.AX": [
 "Cochlear",
+"Australia"
+],
+"CAR.AX": [
+"CAR",
 "Australia"
 ],
 "GPT.AX": [
@@ -8442,6 +8434,22 @@
 ],
 "LNW.AX": [
 "Light & Wonder",
+"Australia"
+],
+"ALQ.AX": [
+"ALS",
+"Australia"
+],
+"PRU.AX": [
+"Perseus Mining",
+"Australia"
+],
+"ALD.AX": [
+"Ampol",
+"Australia"
+],
+"SFR.AX": [
+"Sandfire Resources",
 "Australia"
 ]
 },
@@ -8462,16 +8470,16 @@
 "Enbridge",
 "Canadá"
 ],
-"CNQ.TO": [
-"Canadian Natural Resources",
-"Canadá"
-],
 "CM.TO": [
 "Canadian Imperial Bank of Commerce",
 "Canadá"
 ],
 "BN.TO": [
 "Brookfield",
+"Canadá"
+],
+"CNQ.TO": [
+"Canadian Natural Resources",
 "Canadá"
 ],
 "AEM.TO": [
@@ -8486,68 +8494,68 @@
 "Canadian Pacific Kansas City",
 "Canadá"
 ],
-"CNR.TO": [
-"Canadian National Railway",
-"Canadá"
-],
 "SU.TO": [
 "Suncor Energy",
 "Canadá"
 ],
-"MFC.TO": [
-"Manulife Financial",
+"CNR.TO": [
+"Canadian National Railway",
 "Canadá"
 ],
 "TRP.TO": [
 "TC Energy",
 "Canadá"
 ],
-"ABX.TO": [
-"Barrick Mining",
+"MFC.TO": [
+"Manulife Financial",
 "Canadá"
 ],
 "WPM.TO": [
 "Wheaton Precious Metals",
 "Canadá"
 ],
-"GWO.TO": [
-"Great-West Lifeco",
+"ABX.TO": [
+"Barrick Mining",
 "Canadá"
 ],
-"L.TO": [
-"Loblaw Companies",
+"GWO.TO": [
+"Great-West Lifeco",
 "Canadá"
 ],
 "IMO.TO": [
 "Imperial Oil",
 "Canadá"
 ],
-"ATD.TO": [
-"Alimentation Couche-Tard",
+"L.TO": [
+"Loblaw Companies",
 "Canadá"
 ],
 "NA.TO": [
 "National Bank of Canada",
 "Canadá"
 ],
-"FNV.TO": [
-"Franco-Nevada",
+"ATD.TO": [
+"Alimentation Couche-Tard",
 "Canadá"
 ],
 "CVE.TO": [
 "Cenovus Energy",
 "Canadá"
 ],
+"FNV.TO": [
+"Franco-Nevada",
+"Canadá"
+],
 "TRI.TO": [
 "Thomson Reuters",
 "Canadá"
 ],
-"WCN.TO": [
-"Waste Connections",
-"Canadá"
-],
 "CSU.TO": [
 "Constellation Software",
+"Canadá"
+],
+"WCN.TO": [
+"Waste Connections",
 "Canadá"
 ],
 "DOL.TO": [
@@ -8558,12 +8566,12 @@
 "Power Corporation of Canada",
 "Canadá"
 ],
-"SLF.TO": [
-"Sun Life Financial",
-"Canadá"
-],
 "FFH.TO": [
 "Fairfax Financial",
+"Canadá"
+],
+"SLF.TO": [
+"Sun Life Financial",
 "Canadá"
 ],
 "BIP.TO": [
@@ -8578,12 +8586,12 @@
 "Nutrien",
 "Canadá"
 ],
-"WN.TO": [
-"George Weston",
-"Canadá"
-],
 "FTS.TO": [
 "Fortis",
+"Canadá"
+],
+"WN.TO": [
+"George Weston",
 "Canadá"
 ],
 "PPL.TO": [
@@ -8626,28 +8634,28 @@
 "Rogers Communications",
 "Canadá"
 ],
-"GFL.TO": [
-"GFL Environmental",
-"Canadá"
-],
 "WSP.TO": [
 "WSP Global",
 "Canadá"
 ],
-"RBA.TO": [
-"RB Global",
-"Canadá"
-],
-"TOU.TO": [
-"Tourmaline Oil",
+"GFL.TO": [
+"GFL Environmental",
 "Canadá"
 ],
 "GIB-A.TO": [
 "CGI",
 "Canadá"
 ],
-"T.TO": [
-"TELUS",
+"RBA.TO": [
+"RB Global",
+"Canadá"
+],
+"LUG.TO": [
+"Lundin Gold",
+"Canadá"
+],
+"TOU.TO": [
+"Tourmaline Oil",
 "Canadá"
 ],
 "OVV.TO": [
@@ -8658,16 +8666,16 @@
 "Magna International",
 "Canadá"
 ],
-"FM.TO": [
-"First Quantum Minerals",
-"Canadá"
-],
-"LUG.TO": [
-"Lundin Gold",
+"T.TO": [
+"TELUS",
 "Canadá"
 ],
 "EMA.TO": [
 "Emera",
+"Canadá"
+],
+"FM.TO": [
+"First Quantum Minerals",
 "Canadá"
 ],
 "LUN.TO": [
@@ -8678,20 +8686,16 @@
 "Pan American Silver",
 "Canadá"
 ],
-"MRU.TO": [
-"Metro",
-"Canadá"
-],
 "WCP.TO": [
 "Whitecap Resources",
 "Canadá"
 ],
-"IGM.TO": [
-"IGM Financial",
+"MRU.TO": [
+"Metro",
 "Canadá"
 ],
-"IAG.TO": [
-"iA Financial",
+"IGM.TO": [
+"IGM Financial",
 "Canadá"
 ],
 "CDE.TO": [
@@ -8702,20 +8706,24 @@
 "Sprott Physical Gold Trust",
 "Canadá"
 ],
+"IAG.TO": [
+"iA Financial",
+"Canadá"
+],
+"AGI.TO": [
+"Alamos Gold",
+"Canadá"
+],
 "SAP.TO": [
 "Saputo",
 "Canadá"
 ],
-"ATZ.TO": [
-"Aritzia",
+"CCL-B.TO": [
+"CCL Industries",
 "Canadá"
 ],
 "ALA.TO": [
 "AltaGas",
-"Canadá"
-],
-"CCL-B.TO": [
-"CCL Industries",
 "Canadá"
 ],
 "X.TO": [
@@ -8792,16 +8800,16 @@
 "Rede D'Or São Luiz",
 "Brasil y México"
 ],
-"B3SA3.SA": [
-"B3 S.A. - Brasil, Bolsa, Balcão",
-"Brasil y México"
-],
 "JBSS32.SA": [
 "JBS",
 "Brasil y México"
 ],
 "EMBJ3.SA": [
 "Embraer",
+"Brasil y México"
+],
+"B3SA3.SA": [
+"B3 S.A. - Brasil, Bolsa, Balcão",
 "Brasil y México"
 ],
 "BBSE3.SA": [
@@ -8824,20 +8832,20 @@
 "TIM",
 "Brasil y México"
 ],
-"CPFE3.SA": [
-"CPFL Energia",
-"Brasil y México"
-],
 "GGBR4.SA": [
 "Gerdau",
 "Brasil y México"
 ],
-"PRIO3.SA": [
-"Prio",
+"CPFE3.SA": [
+"CPFL Energia",
 "Brasil y México"
 ],
-"XPBR31.SA": [
-"XP",
+"SAUD3.SA": [
+"Bradsaúde",
+"Brasil y México"
+],
+"PRIO3.SA": [
+"Prio",
 "Brasil y México"
 ],
 "EQTL3.SA": [
@@ -8848,20 +8856,24 @@
 "Companhia Paranaense de Energia - COPEL",
 "Brasil y México"
 ],
-"SAUD3.SA": [
-"Bradsaúde",
+"XPBR31.SA": [
+"XP",
+"Brasil y México"
+],
+"N2ET34.SA": [
+"Cloudflare",
 "Brasil y México"
 ],
 "VBBR3.SA": [
 "Vibra Energia",
 "Brasil y México"
 ],
-"RENT3.SA": [
-"Localiza Rent a Car",
-"Brasil y México"
-],
 "EGIE3.SA": [
 "Engie Brasil Energia",
+"Brasil y México"
+],
+"AURA33.SA": [
+"Aura Minerals",
 "Brasil y México"
 ],
 "MOTV3.SA": [
@@ -8872,20 +8884,16 @@
 "Ultrapar Participações",
 "Brasil y México"
 ],
-"RAIL3.SA": [
-"Rumo",
-"Brasil y México"
-],
-"N2ET34.SA": [
-"Cloudflare",
-"Brasil y México"
-],
 "CMIG4.SA": [
 "Companhia Energética de Minas Gerais - CEMIG",
 "Brasil y México"
 ],
-"AURA33.SA": [
-"Aura Minerals",
+"RENT3.SA": [
+"Localiza Rent a Car",
+"Brasil y México"
+],
+"RAIL3.SA": [
+"Rumo",
 "Brasil y México"
 ],
 "GMEXICOB.MX": [
@@ -8904,16 +8912,12 @@
 "Wal-Mart de México",
 "Brasil y México"
 ],
-"GFNORTEO.MX": [
-"Grupo Financiero Banorte",
+"GCARSOA1.MX": [
+"Grupo Carso",
 "Brasil y México"
 ],
 "KOFUBL.MX": [
 "Coca-Cola FEMSA",
-"Brasil y México"
-],
-"GCARSOA1.MX": [
-"Grupo Carso",
 "Brasil y México"
 ],
 "AC.MX": [
@@ -8924,12 +8928,16 @@
 "Grupo Bimbo",
 "Brasil y México"
 ],
+"CEMEXCPO.MX": [
+"CEMEX",
+"Brasil y México"
+],
 "PE&OLES.MX": [
 "Industrias Peñoles",
 "Brasil y México"
 ],
-"CEMEXCPO.MX": [
-"CEMEX",
+"GFINBURO.MX": [
+"Grupo Financiero Inbursa",
 "Brasil y México"
 ],
 "GAPB.MX": [
@@ -8956,20 +8964,20 @@
 "Promotora y Operadora de Infraestructura, S. A. B. de C. V",
 "Brasil y México"
 ],
-"KIMBERA.MX": [
-"Kimberly-Clark de México, S. A. B. de C. V",
-"Brasil y México"
-],
-"VISTAA.MX": [
-"Vista Energy",
-"Brasil y México"
-],
 "SIGMAFA.MX": [
 "Sigma Foods",
 "Brasil y México"
 ],
 "CHDRAUIB.MX": [
 "Grupo Comercial Chedraui",
+"Brasil y México"
+],
+"KIMBERA.MX": [
+"Kimberly-Clark de México, S. A. B. de C. V",
+"Brasil y México"
+],
+"VISTAA.MX": [
+"Vista Energy",
 "Brasil y México"
 ],
 "GRUMAB.MX": [
@@ -8996,16 +9004,16 @@
 "GCC",
 "Brasil y México"
 ],
-"MEGACPO.MX": [
-"Megacable Holdings, S. A. B. de C. V",
+"CUERVO.MX": [
+"Becle",
+"Brasil y México"
+],
+"ALSEA.MX": [
+"Alsea",
 "Brasil y México"
 ],
 "DANHOS13.MX": [
 "Fibra Danhos",
-"Brasil y México"
-],
-"CUERVO.MX": [
-"Becle",
 "Brasil y México"
 ]
 }
