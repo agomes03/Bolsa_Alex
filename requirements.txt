@@ -1,12 +1,12 @@
 # Versiones exactas probadas juntas (para que una actualización de una librería no rompa la app).
 # Para actualizar: cambia la versión, ejecuta `python -m pytest` y, si todo pasa, súbelo.
-streamlit==1.66.0
-yfinance==1.7.0
+streamlit==1.68.0
+yfinance==1.8.0
 feedparser==6.0.14
-pandas==3.0.5
-numpy==2.5.3
-plotly==7.1.0
+pandas==3.1.2
+numpy==2.5.5
+plotly==7.2.0
 requests==2.34.2
 openpyxl==3.1.5
-scikit-learn==1.9.1
-anthropic==1.14.0
+scikit-learn==1.10.0
+anthropic==1.17.0
