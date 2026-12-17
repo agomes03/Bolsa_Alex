@@ -10,12 +10,13 @@ from __future__ import annotations
 
 import streamlit as st
 
-from ui_comun import aviso_carga_fallida, aviso_datos_antiguos, control_acceso, estilos
+from ui_comun import aviso_carga_fallida, aviso_datos_antiguos, control_acceso, estilos, tirar_para_refrescar
 
 st.set_page_config(page_title="Asistente de Bolsa", page_icon="📈", layout="wide",
                    initial_sidebar_state="collapsed")
 estilos()
 control_acceso()
+tirar_para_refrescar()
 
 from barra_lateral import barra_lateral  # noqa: E402  (después de la contraseña: no se carga nada sin acceso)
 from paginas_acierto import pagina_acierto  # noqa: E402

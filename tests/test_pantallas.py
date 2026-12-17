@@ -936,3 +936,15 @@ def test_hoy_se_actualiza_al_importar_otra_cartera():
     at.run()
     sin_fallos(at)
     assert "Indra" not in texto()
+
+
+def test_arrastrar_para_actualizar_vuelve_a_descargar_los_precios(monkeypatch):
+    import ui_comun
+
+    at = abrir("pagina_calculadoras")
+    ui_comun._VIVOS[("precios", ("SAN.MC",))] = {"valor": {}, "t": 1e12, "hora": "10:00:00", "renovando": False}
+    boton = at.button(key="tirar_refrescar")               # el que pulsa el gesto (oculto con CSS)
+    boton.click().run()
+    sin_fallos(at)
+    assert ("precios", ("SAN.MC",)) not in ui_comun._VIVOS
+    assert any("tirar-refrescar" in e.proto.body for e in at.get("html"))

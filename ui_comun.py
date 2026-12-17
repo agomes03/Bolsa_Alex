@@ -285,6 +285,13 @@ def precalentar(*funciones) -> None:
     threading.Thread(target=correr, daemon=True).start()
 
 
+def refrescar_lo_de_ahora() -> None:
+    """Al arrastrar la pantalla hacia abajo: precios, tablas y noticias se vuelven a descargar ya (no espera al
+    minuto). Lo que cambia poco (datos de empresa, históricos) se queda: así es rápido."""
+    with _CERROJO_VIVOS:
+        _VIVOS.clear()
+
+
 def olvidar_datos_al_dia() -> None:
     """Para «Actualizar todo ahora» (y las pruebas): la próxima vez se descarga todo de nuevo."""
     with _CERROJO_VIVOS:
@@ -1210,6 +1217,16 @@ ESTILOS = """
   font-size: .8rem; letter-spacing: .03em; opacity: .8; }
 .st-key-orden_ticket button[kind="primary"], .st-key-orden_confirmar button[kind="primary"] {
   background: #f7941d; border-color: #f7941d; border-radius: 999px; letter-spacing: .06em; }
+/* Arrastrar hacia abajo para actualizar: el botón que pulsa el gesto no se ve, y el círculo que baja. */
+.st-key-tirar_refrescar { display: none !important; }
+#tirar-refrescar { position: fixed; top: 0; left: 50%; z-index: 1000000; width: 40px; height: 40px;
+  border-radius: 50%; background: #fff; color: #ff6600; font-size: 24px; font-weight: 700; line-height: 40px;
+  text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,.25); opacity: 0; transform: translate(-50%, -50px);
+  pointer-events: none; }
+#tirar-refrescar.listo { background: #ff6600; color: #fff; }
+#tirar-refrescar.gira { animation: tirar-gira .8s linear infinite; }
+@keyframes tirar-gira { from { transform: translate(-50%, 20px) rotate(0deg); }
+                        to { transform: translate(-50%, 20px) rotate(360deg); } }
 /* Cifras un poco más pequeñas: caben más sin hacer scroll. */
 [data-testid="stMetricValue"] { font-size: clamp(1.3rem, 2.4vw, 1.9rem); }
 @media (max-width: 640px) {
@@ -1265,7 +1282,86 @@ AYUDAS_TACTILES = """
 """
 
 
+# Arrastrar hacia abajo para actualizar (como en las apps del móvil). El gesto del navegador no funciona aquí: en
+# Streamlit Cloud la app va dentro de un marco y lo que se desplaza no es la página. Se hace a mano: si estás arriba
+# del todo y arrastras hacia abajo, baja un círculo ↻; al soltar pasado el punto, pulsa el botón oculto
+# «tirar_refrescar» y el círculo gira hasta que la página termina de recalcularse.
+TIRAR_PARA_REFRESCAR = """
+<script>
+(() => {
+  if (window.__tirarRefrescar) return;
+  window.__tirarRefrescar = true;
+  const UMBRAL = 70, MAXIMO = 110;
+  const NO = '[data-testid="stSidebar"], [data-testid="stPlotlyChart"], .stPlotlyChart, [data-testid="stDataFrame"], '
+           + '[data-testid="stDataFrameResizable"], input, textarea, select, [role="slider"], [role="dialog"]';
+  const circulo = document.createElement('div');
+  circulo.id = 'tirar-refrescar';
+  circulo.textContent = '↻';
+  document.body.appendChild(circulo);
+  let inicioY = null, tirado = 0, girando = false;
+  const arriba = (el) => {
+    if ((window.scrollY || document.documentElement.scrollTop) > 0) return false;
+    for (let n = el; n && n !== document.body; n = n.parentElement) if (n.scrollTop > 0) return false;
+    return true;
+  };
+  const pintar = (d, listo) => {
+    circulo.style.transform = `translate(-50%, ${d - 50}px) rotate(${d * 3}deg)`;
+    circulo.style.opacity = Math.min(d / UMBRAL, 1);
+    circulo.classList.toggle('listo', listo);
+  };
+  const esconder = () => {
+    circulo.classList.remove('gira', 'listo');
+    circulo.style.transition = 'transform .25s, opacity .25s';
+    pintar(0, false);
+    setTimeout(() => { circulo.style.transition = ''; }, 260);
+  };
+  document.addEventListener('touchstart', (e) => {
+    if (girando || e.touches.length !== 1 || (e.target.closest && e.target.closest(NO)) || !arriba(e.target)) {
+      inicioY = null; return;
+    }
+    inicioY = e.touches[0].clientY; tirado = 0;
+  }, {passive: true});
+  document.addEventListener('touchmove', (e) => {
+    if (inicioY === null) return;
+    const dy = e.touches[0].clientY - inicioY;
+    if (dy <= 0) { if (tirado) pintar(0, false); tirado = 0; return; }
+    tirado = Math.min(dy * 0.5, MAXIMO);
+    if (tirado > 5 && e.cancelable) e.preventDefault();     // que no rebote la página mientras se tira
+    pintar(tirado, tirado >= UMBRAL);
+  }, {passive: false});
+  document.addEventListener('touchend', () => {
+    if (inicioY === null) return;
+    inicioY = null;
+    if (tirado < UMBRAL) { esconder(); return; }
+    const boton = document.querySelector('.st-key-tirar_refrescar button');
+    if (!boton) { esconder(); return; }
+    girando = true;
+    circulo.classList.add('gira');
+    pintar(UMBRAL, true);
+    boton.click();
+    const app = document.querySelector('[data-testid="stApp"]');
+    let visto = false;
+    const inicio = Date.now();
+    const vigilar = setInterval(() => {
+      const estado = app && app.getAttribute('data-test-script-state');
+      if (estado === 'running') visto = true;
+      if ((visto && estado !== 'running') || Date.now() - inicio > 20000 || (!visto && Date.now() - inicio > 3000)) {
+        clearInterval(vigilar); girando = false; esconder();
+      }
+    }, 150);
+  }, {passive: true});
+})();
+</script>
+"""
+
+
 def estilos() -> None:
     st.html(ESTILOS)
     st.html(AYUDAS_TACTILES, unsafe_allow_javascript=True)
+
+
+def tirar_para_refrescar() -> None:
+    """El gesto de arrastrar hacia abajo para actualizar (después de la contraseña)."""
+    st.html(TIRAR_PARA_REFRESCAR, unsafe_allow_javascript=True)
+    st.button("Actualizar", key="tirar_refrescar", on_click=refrescar_lo_de_ahora)
 
