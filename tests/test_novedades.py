@@ -319,3 +319,29 @@ def test_orden_limitada_cuanto_ganas_o_pierdes():
     p = costes.precio_sin_perder(100, 65.0, "SAN.MC", t)
     assert 65.0 < p < 65.5
     assert abs(costes.resultado_orden(100, 65.0, p, "SAN.MC", t)["neto"]) < 0.01
+
+
+def test_pendientes_olvidan_los_valores_que_ya_no_tienes():
+    from datetime import date
+
+    from bolsa import agenda, alertas
+
+    cuenta = {"posiciones": {"SAN.MC": {}},
+              "alertas": [
+                  {"id": 1, "ticker": "SAN.MC", "nombre": "Santander", "tipo": "baja", "precio": 10.0,
+                   "nota": alertas.NOTA_ALARMA, "creada": "2026-11-01", "disparada": "2026-12-01", "precio_disparo": 9.9},
+                  {"id": 2, "ticker": "IDR.MC", "nombre": "Indra", "tipo": "baja", "precio": 40.0,
+                   "nota": alertas.NOTA_ALARMA, "creada": "2026-11-01", "disparada": "2026-12-01", "precio_disparo": 39},
+                  {"id": 3, "ticker": "ITX.MC", "nombre": "Inditex", "tipo": "baja", "precio": 50.0,
+                   "nota": "Desde mi lista", "creada": "2026-11-01", "disparada": "2026-12-01", "precio_disparo": 49}],
+              "diario": [
+                  {"id": 1, "ticker": "IDR.MC", "nombre": "Indra", "accion": "Compra", "revisar": "2026-12-01"},
+                  {"id": 2, "ticker": "SAN.MC", "nombre": "Santander", "accion": "Compra", "revisar": "2026-12-01"},
+                  {"id": 3, "ticker": "REP.MC", "nombre": "Repsol", "accion": "Idea para vigilar",
+                   "revisar": "2026-12-01"}]}
+    textos = " ".join(x["titulo"] + x["texto"] for x in agenda.pendientes(cuenta, date(2026, 12, 17)))
+    assert "Santander" in textos and "Inditex" in textos and "Repsol" in textos    # lo tuyo y lo que vigilas
+    assert "Indra" not in textos                                                     # ya no la tienes
+    assert alertas.quitar_huerfanas(cuenta)
+    assert [a["ticker"] for a in cuenta["alertas"]] == ["SAN.MC", "ITX.MC"]
+    assert not alertas.quitar_huerfanas(cuenta)

@@ -22,7 +22,12 @@ def pendientes(d: dict, hoy: date | None = None) -> list[dict]:
     """`d`: los datos guardados del usuario."""
     hoy = hoy or date.today()
     salida = []
+    # Lo de valores que ya no tienes (vendidos, o fuera de la última cartera importada) no sale aquí: sigue
+    # en 📒 Seguimiento. Salvo los avisos e ideas que pusiste a propósito para valores que no tienes.
+    posiciones = d.get("posiciones")
     for a in d.get("alertas", []):
+        if posiciones is not None and alertas.huerfana(a, posiciones):
+            continue
         if a.get("disparada") and not a.get("vista"):
             salida.append(_item(1, "🔔", alertas.texto(a, a.get("precio_disparo")),
                                 f"Saltó el {date.fromisoformat(a['disparada']).strftime('%d/%m')}. Decide con calma "
@@ -31,7 +36,8 @@ def pendientes(d: dict, hoy: date | None = None) -> list[dict]:
     if aportaciones.pendiente(cfg, hoy):
         salida.append(_item(2, "💶", f"Toca tu aportación mensual de {_eur(cfg['importe'])}",
                             "Mira a dónde llevarla para acercarte a tu reparto ideal y apúntala cuando la hagas."))
-    revisar = diario.pendientes(d.get("diario", []), hoy)
+    revisar = [e for e in diario.pendientes(d.get("diario", []), hoy)
+               if posiciones is None or e.get("ticker") in posiciones or e.get("accion") == "Idea para vigilar"]
     if revisar:
         nombres = ", ".join(sorted({e["nombre"] for e in revisar})[:3])
         salida.append(_item(3, "📓", f"Revisa {len(revisar)} apunte{'s' if len(revisar) > 1 else ''} de tu diario",

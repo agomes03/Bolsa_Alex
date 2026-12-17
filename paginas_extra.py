@@ -1599,6 +1599,7 @@ def revisar_e_importar(leidas: pd.DataFrame, origen: str, cuenta: str):
                             nota=f"Importada ({origen})", fx=fx(tk, funds.get(tk)) or 1.0)
             cr["posiciones"][tk].update(nombre=str(r["nombre"]), clase=r["clase"] if r["clase"] in CLASES
                                         else clase_de(tk, None, str(r["nombre"])), **conservar.get(tk, {}))
+        alertas.quitar_huerfanas(cr)      # las alarmas de los valores que ya no tienes se van con ellos
         guardar_datos()
         if malas:
             st.warning("No se importaron (falta código, títulos o precio): " + ", ".join(malas))
@@ -1606,7 +1607,7 @@ def revisar_e_importar(leidas: pd.DataFrame, origen: str, cuenta: str):
 
 
 CAIDA_ALARMA = 0.10        # nivel de alarma por defecto: un 10 % por debajo del precio de hoy
-NOTA_ALARMA = "Nivel de alarma de tu posición sin stop-loss"
+NOTA_ALARMA = alertas.NOTA_ALARMA
 
 
 def _posiciones_de(d: dict, ticker: str) -> list[dict]:

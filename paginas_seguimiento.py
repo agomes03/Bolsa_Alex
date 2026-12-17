@@ -58,6 +58,8 @@ def _elegir_valor(clave: str) -> tuple[str, str]:
 def actualizar_alertas() -> None:
     """Comprueba los avisos activos con las cotizaciones desde que se crearon y guarda los que han saltado."""
     d = cuenta_activa()
+    if alertas.quitar_huerfanas(d):        # alarmas de posiciones que ya no tienes (p. ej. tras importar otra cartera)
+        guardar_datos()
     activas = [a for a in d.get("alertas", []) if not a.get("disparada")]
     if not activas:
         return

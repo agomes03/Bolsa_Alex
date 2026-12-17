@@ -13,6 +13,26 @@ from datetime import date, datetime
 import pandas as pd
 
 TIPOS = {"baja": "baja de", "sube": "sube de"}
+# Aviso que la app crea sola para una posición «sin stop-loss, solo vigilar»: va con la posición y, si ya no la
+# tienes (la vendiste o importaste otra cartera), deja de tener sentido.
+NOTA_ALARMA = "Nivel de alarma de tu posición sin stop-loss"
+
+
+def huerfana(a: dict, posiciones: dict) -> bool:
+    """El aviso es la alarma de una posición que ya no tienes."""
+    return a.get("nota") == NOTA_ALARMA and a.get("ticker") not in posiciones
+
+
+def quitar_huerfanas(cuenta: dict) -> bool:
+    """Borra de la cuenta las alarmas de posiciones que ya no tiene. Devuelve si ha quitado alguna."""
+    if "posiciones" not in cuenta:
+        return False
+    antes = cuenta.get("alertas", [])
+    quedan = [a for a in antes if not huerfana(a, cuenta["posiciones"])]
+    if len(quedan) == len(antes):
+        return False
+    cuenta["alertas"] = quedan
+    return True
 
 
 def nueva(lista: list[dict], ticker: str, nombre: str, tipo: str, precio: float, precio_actual: float | None,
@@ -153,5 +173,5 @@ def describir(a: dict) -> str:
     return f"Avísame si {a['nombre']} {TIPOS[a['tipo']]} {_num(a['precio'])}"
 
 
-__all__ = ["TIPOS", "nueva", "cumple", "revisar", "cruces_en_ventana", "ultimo_cruce", "cruces_nuevos", "texto",
+__all__ = ["TIPOS", "NOTA_ALARMA", "huerfana", "quitar_huerfanas", "nueva", "cumple", "revisar", "cruces_en_ventana", "ultimo_cruce", "cruces_nuevos", "texto",
            "describir"]

@@ -918,3 +918,21 @@ def test_interruptor_de_modo_oscuro():
     assert "_tema_pendiente" not in at.session_state       # el cambio se ha mandado al navegador
     html = [e.proto.body for e in at.get("html") if "stActiveTheme" in e.proto.body]
     assert html and 'JSON.stringify("Dark")' in html[0]
+
+
+def test_hoy_se_actualiza_al_importar_otra_cartera():
+    from bolsa import alertas
+
+    cr = cartera_de_prueba()
+    cr["alertas"] = [{"id": 1, "ticker": "IDR.MC", "nombre": "Indra", "tipo": "baja", "precio": 40.0,
+                      "nota": alertas.NOTA_ALARMA, "creada": "2026-11-01", "creada_hora": None,
+                      "disparada": "2026-12-01", "precio_disparo": 39.0}]
+    at = abrir("pagina_hoy", datos_usuario={"cartera_real": cr})
+    sin_fallos(at)
+    texto = lambda: " ".join(m.value for m in at.markdown) + " ".join(e.label for e in at.expander)  # noqa: E731
+    assert "Indra" in texto()
+    del cr["posiciones"]["IDR.MC"]                      # la nueva cartera importada ya no la tiene
+    at.session_state["_datos"] = {"cartera_real": cr}
+    at.run()
+    sin_fallos(at)
+    assert "Indra" not in texto()

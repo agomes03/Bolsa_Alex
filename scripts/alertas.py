@@ -37,7 +37,8 @@ def main() -> int:
     alm = almacen.Almacen(gist_token=os.environ["GIST_TOKEN"], gist_id=os.environ["GIST_ID"])
     d = alm.cargar()
     lista = cuentas.asegurar(d)                 # los avisos son de cada cuenta (tuya, de tu madre...)
-    activas = {n: [a for a in c.get("alertas", []) if not a.get("disparada")] for n, c in lista.items()}
+    activas = {n: [a for a in c.get("alertas", []) if not a.get("disparada")
+                   and not alertas.huerfana(a, c.get("posiciones", {}))] for n, c in lista.items()}
     if not any(activas.values()):
         print("No hay avisos activos.")
         return 0
